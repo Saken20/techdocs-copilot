@@ -1,0 +1,243 @@
+{
+ "doc_id": "kv220-parts",
+ "file": "kv220-parts.pdf",
+ "title": "KV-220. Каталог запасных частей",
+ "model": "KV-220",
+ "lang": "ru",
+ "kind": "parts",
+ "scanned": false,
+ "has_schematic": false,
+ "pages": 1,
+ "sha256": "3ec47f869f1bbf08b83bf3f996f1d047d437bc08e87aeec82b37fc7ac6b0d60a",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "kv220-parts#part:KV-1656",
+   "doc_id": "kv220-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    132.25,
+    546.28,
+    150.3
+   ],
+   "kind": "table_row",
+   "anchor": "KV-1656",
+   "text": "KV-1656 | Винтовая пара | KV-A1 Винтовой блок | 4 | 24",
+   "meta": {
+    "model": "KV-220",
+    "part": "KV-1656",
+    "assembly": "KV-A1"
+   }
+  },
+  {
+   "fact_id": "kv220-parts#part:KV-2142",
+   "doc_id": "kv220-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    148.3,
+    546.28,
+    166.35
+   ],
+   "kind": "table_row",
+   "anchor": "KV-2142",
+   "text": "KV-2142 | Подшипник ротора | KV-A1 Винтовой блок | 4 | 6",
+   "meta": {
+    "model": "KV-220",
+    "part": "KV-2142",
+    "assembly": "KV-A1"
+   }
+  },
+  {
+   "fact_id": "kv220-parts#part:KV-9692",
+   "doc_id": "kv220-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    164.35,
+    546.28,
+    182.4
+   ],
+   "kind": "table_row",
+   "anchor": "KV-9692",
+   "text": "KV-9692 | Впускной клапан | KV-A1 Винтовой блок | 2 | 36",
+   "meta": {
+    "model": "KV-220",
+    "part": "KV-9692",
+    "assembly": "KV-A1"
+   }
+  },
+  {
+   "fact_id": "kv220-parts#part:KV-3063",
+   "doc_id": "kv220-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    180.4,
+    546.28,
+    198.45
+   ],
+   "kind": "table_row",
+   "anchor": "KV-3063",
+   "text": "KV-3063 | Вентилятор охладителя | KV-A2 Система охлаждения | 4 | 12",
+   "meta": {
+    "model": "KV-220",
+    "part": "KV-3063",
+    "assembly": "KV-A2"
+   }
+  },
+  {
+   "fact_id": "kv220-parts#part:KV-8243",
+   "doc_id": "kv220-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    196.45,
+    546.28,
+    214.5
+   ],
+   "kind": "table_row",
+   "anchor": "KV-8243",
+   "text": "KV-8243 | Масляный радиатор | KV-A2 Система охлаждения | 1 | 24",
+   "meta": {
+    "model": "KV-220",
+    "part": "KV-8243",
+    "assembly": "KV-A2"
+   }
+  },
+  {
+   "fact_id": "kv220-parts#part:KV-5184",
+   "doc_id": "kv220-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    212.5,
+    546.28,
+    230.55
+   ],
+   "kind": "table_row",
+   "anchor": "KV-5184",
+   "text": "KV-5184 | Термостатический клапан | KV-A2 Система охлаждения | 2 | 36",
+   "meta": {
+    "model": "KV-220",
+    "part": "KV-5184",
+    "assembly": "KV-A2"
+   }
+  },
+  {
+   "fact_id": "kv220-parts#part:KV-1179",
+   "doc_id": "kv220-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    228.55,
+    546.28,
+    246.6
+   ],
+   "kind": "table_row",
+   "anchor": "KV-1179",
+   "text": "KV-1179 | Масляный фильтр | KV-A3 Система смазки | 2 | 36",
+   "meta": {
+    "model": "KV-220",
+    "part": "KV-1179",
+    "assembly": "KV-A3"
+   }
+  },
+  {
+   "fact_id": "kv220-parts#part:KV-6450",
+   "doc_id": "kv220-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    244.6,
+    546.28,
+    262.65
+   ],
+   "kind": "table_row",
+   "anchor": "KV-6450",
+   "text": "KV-6450 | Маслоотделитель | KV-A3 Система смазки | 4 | 12",
+   "meta": {
+    "model": "KV-220",
+    "part": "KV-6450",
+    "assembly": "KV-A3"
+   }
+  },
+  {
+   "fact_id": "kv220-parts#part:KV-4239",
+   "doc_id": "kv220-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    260.65,
+    546.28,
+    278.7
+   ],
+   "kind": "table_row",
+   "anchor": "KV-4239",
+   "text": "KV-4239 | Датчик давления масла | KV-A3 Система смазки | 2 | 36",
+   "meta": {
+    "model": "KV-220",
+    "part": "KV-4239",
+    "assembly": "KV-A3"
+   }
+  },
+  {
+   "fact_id": "kv220-parts#part:KV-9381",
+   "doc_id": "kv220-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    276.7,
+    546.28,
+    294.75
+   ],
+   "kind": "table_row",
+   "anchor": "KV-9381",
+   "text": "KV-9381 | Контроллер компрессора | KV-A4 Блок управления | 4 | 6",
+   "meta": {
+    "model": "KV-220",
+    "part": "KV-9381",
+    "assembly": "KV-A4"
+   }
+  },
+  {
+   "fact_id": "kv220-parts#part:KV-2121",
+   "doc_id": "kv220-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    292.75,
+    546.28,
+    310.8
+   ],
+   "kind": "table_row",
+   "anchor": "KV-2121",
+   "text": "KV-2121 | Датчик температуры нагнетания | KV-A4 Блок управления | 2 | 24",
+   "meta": {
+    "model": "KV-220",
+    "part": "KV-2121",
+    "assembly": "KV-A4"
+   }
+  },
+  {
+   "fact_id": "kv220-parts#part:KV-7532",
+   "doc_id": "kv220-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    308.8,
+    546.28,
+    326.85
+   ],
+   "kind": "table_row",
+   "anchor": "KV-7532",
+   "text": "KV-7532 | Пускатель звезда-треугольник | KV-A4 Блок управления | 1 | 36",
+   "meta": {
+    "model": "KV-220",
+    "part": "KV-7532",
+    "assembly": "KV-A4"
+   }
+  }
+ ]
+}

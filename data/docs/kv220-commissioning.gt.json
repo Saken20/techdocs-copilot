@@ -1,0 +1,75 @@
+{
+ "doc_id": "kv220-commissioning",
+ "file": "kv220-commissioning.pdf",
+ "title": "Акт пусконаладочных работ KV-220 (копия)",
+ "model": "KV-220",
+ "lang": "ru",
+ "kind": "form",
+ "scanned": true,
+ "has_schematic": false,
+ "pages": 1,
+ "sha256": "0706ad22817366730f1c9bf7ab8451cf19a58b96952e4bc2e5f08efb7dcbe9f9",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "kv220-commissioning#field:set_pressure",
+   "doc_id": "kv220-commissioning",
+   "page": 1,
+   "bbox": [
+    49.0,
+    104.2,
+    546.28,
+    124.2
+   ],
+   "kind": "table_row",
+   "anchor": "7,5 бар",
+   "text": "Давление настройки | 7,5 бар",
+   "meta": {}
+  },
+  {
+   "fact_id": "kv220-commissioning#field:test_temp",
+   "doc_id": "kv220-commissioning",
+   "page": 1,
+   "bbox": [
+    49.0,
+    122.2,
+    546.28,
+    142.2
+   ],
+   "kind": "table_row",
+   "anchor": "88 °C",
+   "text": "Температура нагнетания при испытании | 88 °C",
+   "meta": {}
+  },
+  {
+   "fact_id": "kv220-commissioning#field:insulation",
+   "doc_id": "kv220-commissioning",
+   "page": 1,
+   "bbox": [
+    49.0,
+    140.2,
+    546.28,
+    160.2
+   ],
+   "kind": "table_row",
+   "anchor": "120 МОм",
+   "text": "Сопротивление изоляции двигателя | 120 МОм",
+   "meta": {}
+  },
+  {
+   "fact_id": "kv220-commissioning#field:date",
+   "doc_id": "kv220-commissioning",
+   "page": 1,
+   "bbox": [
+    49.0,
+    158.2,
+    546.28,
+    178.2
+   ],
+   "kind": "table_row",
+   "anchor": "02.09.2024",
+   "text": "Дата пуска | 02.09.2024",
+   "meta": {}
+  }
+ ]
+}

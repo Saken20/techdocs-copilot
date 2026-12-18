@@ -1,0 +1,41 @@
+{
+ "host": "http://127.0.0.1:8765",
+ "levels": [
+  {
+   "requests": 8,
+   "failures": 0,
+   "p50_ms": 17000.0,
+   "p95_ms": 19573.0,
+   "max_ms": 19573.57600002433,
+   "rps": 0.06303590265490544,
+   "users": 1,
+   "duration_s": 120,
+   "wall_s": 140.9,
+   "answers_per_min": 3.41
+  },
+  {
+   "requests": 22,
+   "failures": 6,
+   "p50_ms": 96000.0,
+   "p95_ms": 144000.0,
+   "max_ms": 144569.11240000045,
+   "rps": 0.1001108853722505,
+   "users": 10,
+   "duration_s": 120,
+   "wall_s": 222.8,
+   "answers_per_min": 4.31
+  },
+  {
+   "requests": 53,
+   "failures": 50,
+   "p50_ms": 180000.0,
+   "p95_ms": 180000.0,
+   "max_ms": 180063.63650001003,
+   "rps": 0.2899734465029171,
+   "users": 50,
+   "duration_s": 120,
+   "wall_s": 186.0,
+   "answers_per_min": 0.97
+  }
+ ]
+}

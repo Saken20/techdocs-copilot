@@ -1,0 +1,249 @@
+{
+ "doc_id": "es30-guide-en",
+ "file": "es30-guide-en.pdf",
+ "title": "ES-30 Quick Reference",
+ "model": "ES-30",
+ "lang": "en",
+ "kind": "guide",
+ "scanned": false,
+ "has_schematic": false,
+ "pages": 1,
+ "sha256": "494608ce5bb0cd9ed6953a444c4f9c8aca5a31fcb63202feaeddf765667fe7ca",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "es30-guide-en#code:E-17",
+   "doc_id": "es30-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    143.15,
+    546.28,
+    161.2
+   ],
+   "kind": "table_row",
+   "anchor": "E-17",
+   "text": "E-17 | Calibration error: gearbox | Follow procedure P-ES-01",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-17"
+   }
+  },
+  {
+   "fact_id": "es30-guide-en#code:E-23",
+   "doc_id": "es30-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    159.2,
+    546.28,
+    177.25
+   ],
+   "kind": "table_row",
+   "anchor": "E-23",
+   "text": "E-23 | Overheating: drive chain | Follow procedure P-ES-01",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-23"
+   }
+  },
+  {
+   "fact_id": "es30-guide-en#code:E-24",
+   "doc_id": "es30-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    175.25,
+    546.28,
+    193.3
+   ],
+   "kind": "table_row",
+   "anchor": "E-24",
+   "text": "E-24 | Overcurrent: friction wheel | Follow procedure P-ES-02",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-24"
+   }
+  },
+  {
+   "fact_id": "es30-guide-en#code:E-28",
+   "doc_id": "es30-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    191.3,
+    546.28,
+    209.35
+   ],
+   "kind": "table_row",
+   "anchor": "E-28",
+   "text": "E-28 | No signal: handrail speed sensor | Follow procedure P-ES-02",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-28"
+   }
+  },
+  {
+   "fact_id": "es30-guide-en#code:E-38",
+   "doc_id": "es30-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    207.35,
+    546.28,
+    225.4
+   ],
+   "kind": "table_row",
+   "anchor": "E-38",
+   "text": "E-38 | Undervoltage: step sag sensor | Follow procedure P-ES-03",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-38"
+   }
+  },
+  {
+   "fact_id": "es30-guide-en#code:E-44",
+   "doc_id": "es30-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    223.4,
+    546.28,
+    241.45
+   ],
+   "kind": "table_row",
+   "anchor": "E-44",
+   "text": "E-44 | Response timeout: step chain | Follow procedure P-ES-03",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-44"
+   }
+  },
+  {
+   "fact_id": "es30-guide-en#code:E-46",
+   "doc_id": "es30-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    239.45,
+    546.28,
+    257.5
+   ],
+   "kind": "table_row",
+   "anchor": "E-46",
+   "text": "E-46 | Excessive wear: comb plate switch | Follow procedure P-ES-04",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-46"
+   }
+  },
+  {
+   "fact_id": "es30-guide-en#code:E-57",
+   "doc_id": "es30-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    255.5,
+    546.28,
+    273.55
+   ],
+   "kind": "table_row",
+   "anchor": "E-57",
+   "text": "E-57 | Jamming: emergency stop button | Follow procedure P-ES-04",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-57"
+   }
+  },
+  {
+   "fact_id": "es30-guide-en#param:width",
+   "doc_id": "es30-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    320.0,
+    546.28,
+    338.05
+   ],
+   "kind": "table_row",
+   "anchor": "1000 мм",
+   "text": "Step width | 1000 мм",
+   "meta": {}
+  },
+  {
+   "fact_id": "es30-guide-en#param:speed",
+   "doc_id": "es30-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    336.05,
+    546.28,
+    354.1
+   ],
+   "kind": "table_row",
+   "anchor": "0,5 м/с",
+   "text": "Step band speed | 0,5 м/с",
+   "meta": {}
+  },
+  {
+   "fact_id": "es30-guide-en#param:angle",
+   "doc_id": "es30-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    352.1,
+    546.28,
+    370.15
+   ],
+   "kind": "table_row",
+   "anchor": "30°",
+   "text": "Inclination angle | 30°",
+   "meta": {}
+  },
+  {
+   "fact_id": "es30-guide-en#param:power",
+   "doc_id": "es30-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    368.15,
+    546.28,
+    386.2
+   ],
+   "kind": "table_row",
+   "anchor": "11 кВт",
+   "text": "Drive power | 11 кВт",
+   "meta": {}
+  },
+  {
+   "fact_id": "es30-guide-en#param:supply",
+   "doc_id": "es30-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    384.2,
+    546.28,
+    402.25
+   ],
+   "kind": "table_row",
+   "anchor": "380 В, 50 Гц",
+   "text": "Supply voltage | 380 В, 50 Гц",
+   "meta": {}
+  },
+  {
+   "fact_id": "es30-guide-en#param:capacity",
+   "doc_id": "es30-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    400.25,
+    546.28,
+    418.3
+   ],
+   "kind": "table_row",
+   "anchor": "9000 чел/ч",
+   "text": "Capacity | 9000 чел/ч",
+   "meta": {}
+  }
+ ]
+}

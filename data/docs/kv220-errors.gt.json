@@ -1,0 +1,198 @@
+{
+ "doc_id": "kv220-errors",
+ "file": "kv220-errors.pdf",
+ "title": "KV-220. Коды ошибок",
+ "model": "KV-220",
+ "lang": "ru",
+ "kind": "errors",
+ "scanned": false,
+ "has_schematic": false,
+ "pages": 2,
+ "sha256": "7d18356c012bf6a90f64a332d6b8abc035822307b31efdc7b691c42e2b053349",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "kv220-errors#code:E-15",
+   "doc_id": "kv220-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    132.25,
+    546.28,
+    150.3
+   ],
+   "kind": "table_row",
+   "anchor": "E-15",
+   "text": "E-15 | Заклинивание: подшипник ротора | KV-A1 Винтовой блок | Подшипник ротора, KV-2142 | P-KV-01",
+   "meta": {
+    "model": "KV-220",
+    "code": "E-15",
+    "part": "KV-2142",
+    "assembly": "KV-A1",
+    "procedure": "P-KV-01"
+   }
+  },
+  {
+   "fact_id": "kv220-errors#code:E-21",
+   "doc_id": "kv220-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    148.3,
+    546.28,
+    166.35
+   ],
+   "kind": "table_row",
+   "anchor": "E-21",
+   "text": "E-21 | Перегрев: впускной клапан | KV-A1 Винтовой блок | Впускной клапан, KV-9692 | P-KV-01",
+   "meta": {
+    "model": "KV-220",
+    "code": "E-21",
+    "part": "KV-9692",
+    "assembly": "KV-A1",
+    "procedure": "P-KV-01"
+   }
+  },
+  {
+   "fact_id": "kv220-errors#code:E-28",
+   "doc_id": "kv220-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    164.35,
+    546.28,
+    193.45
+   ],
+   "kind": "table_row",
+   "anchor": "E-28",
+   "text": "E-28 | Пониженное напряжение: вентилятор охладителя | KV-A2 Система охлаждения | Вентилятор охладителя, KV-3063 | P-KV-02",
+   "meta": {
+    "model": "KV-220",
+    "code": "E-28",
+    "part": "KV-3063",
+    "assembly": "KV-A2",
+    "procedure": "P-KV-02"
+   }
+  },
+  {
+   "fact_id": "kv220-errors#code:E-41",
+   "doc_id": "kv220-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    191.45,
+    546.28,
+    220.55
+   ],
+   "kind": "table_row",
+   "anchor": "E-41",
+   "text": "E-41 | Превышение тока: масляный радиатор | KV-A2 Система охлаждения | Масляный радиатор, KV-8243 | P-KV-02",
+   "meta": {
+    "model": "KV-220",
+    "code": "E-41",
+    "part": "KV-8243",
+    "assembly": "KV-A2",
+    "procedure": "P-KV-02"
+   }
+  },
+  {
+   "fact_id": "kv220-errors#code:E-48",
+   "doc_id": "kv220-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    218.55,
+    546.28,
+    247.65
+   ],
+   "kind": "table_row",
+   "anchor": "E-48",
+   "text": "E-48 | Износ выше допустимого: масляный фильтр | KV-A3 Система смазки | Масляный фильтр, KV-1179 | P-KV-03",
+   "meta": {
+    "model": "KV-220",
+    "code": "E-48",
+    "part": "KV-1179",
+    "assembly": "KV-A3",
+    "procedure": "P-KV-03"
+   }
+  },
+  {
+   "fact_id": "kv220-errors#code:E-49",
+   "doc_id": "kv220-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    245.65,
+    546.28,
+    274.75
+   ],
+   "kind": "table_row",
+   "anchor": "E-49",
+   "text": "E-49 | Нет сигнала: датчик давления масла | KV-A3 Система смазки | Датчик давления масла, KV-4239 | P-KV-03",
+   "meta": {
+    "model": "KV-220",
+    "code": "E-49",
+    "part": "KV-4239",
+    "assembly": "KV-A3",
+    "procedure": "P-KV-03"
+   }
+  },
+  {
+   "fact_id": "kv220-errors#code:E-50",
+   "doc_id": "kv220-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    272.75,
+    546.28,
+    301.85
+   ],
+   "kind": "table_row",
+   "anchor": "E-50",
+   "text": "E-50 | Превышено время срабатывания: пускатель звезда-треугольник | KV-A4 Блок управления | Пускатель звезда-треугольник, KV-7532 | P-KV-04",
+   "meta": {
+    "model": "KV-220",
+    "code": "E-50",
+    "part": "KV-7532",
+    "assembly": "KV-A4",
+    "procedure": "P-KV-04"
+   }
+  },
+  {
+   "fact_id": "kv220-errors#code:E-56",
+   "doc_id": "kv220-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    299.85,
+    546.28,
+    328.95
+   ],
+   "kind": "table_row",
+   "anchor": "E-56",
+   "text": "E-56 | Ошибка калибровки: датчик температуры нагнетания | KV-A4 Блок управления | Датчик температуры нагнетания, KV-2121 | P-KV-04",
+   "meta": {
+    "model": "KV-220",
+    "code": "E-56",
+    "part": "KV-2121",
+    "assembly": "KV-A4",
+    "procedure": "P-KV-04"
+   }
+  },
+  {
+   "fact_id": "kv220-errors#text:reset",
+   "doc_id": "kv220-errors",
+   "page": 2,
+   "bbox": [
+    49.0,
+    79.4,
+    546.28,
+    121.9
+   ],
+   "kind": "text",
+   "anchor": "Сброс",
+   "text": "После устранения неисправности сбросьте код ошибки в сервисном меню контроллера (пункт «Журнал» → «Сброс»). Если код повторяется более трёх раз в течение суток, оборудование выводится из эксплуатации до выяснения причины.",
+   "meta": {}
+  }
+ ]
+}

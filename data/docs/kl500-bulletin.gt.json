@@ -1,0 +1,75 @@
+{
+ "doc_id": "kl500-bulletin",
+ "file": "kl500-bulletin.pdf",
+ "title": "Сервисный бюллетень SB-KL-30",
+ "model": "KL-500",
+ "lang": "ru",
+ "kind": "bulletin",
+ "scanned": true,
+ "has_schematic": false,
+ "pages": 1,
+ "sha256": "7bb8f38b9fe0ed7de800d4f0b9b16ef5eed97ba099347d31926e8d67cefa0966",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "kl500-bulletin#sb:scope",
+   "doc_id": "kl500-bulletin",
+   "page": 1,
+   "bbox": [
+    49.0,
+    102.7,
+    546.28,
+    118.2
+   ],
+   "kind": "text",
+   "anchor": "KL03142",
+   "text": "Распространяется на: Конвейер ленточный KL-500, заводские номера KL03142–KL03844.",
+   "meta": {}
+  },
+  {
+   "fact_id": "kl500-bulletin#sb:cause",
+   "doc_id": "kl500-bulletin",
+   "page": 1,
+   "bbox": [
+    49.0,
+    119.2,
+    546.28,
+    148.2
+   ],
+   "kind": "text",
+   "anchor": "E-38",
+   "text": "Причина: возможен отказ детали «Лента резинотканевая» (KL-8090), сопровождающийся кодом ошибки E-38.",
+   "meta": {}
+  },
+  {
+   "fact_id": "kl500-bulletin#sb:action",
+   "doc_id": "kl500-bulletin",
+   "page": 1,
+   "bbox": [
+    49.0,
+    149.2,
+    546.28,
+    164.7
+   ],
+   "kind": "text",
+   "anchor": "KL-8090-R2",
+   "text": "Требуемое действие: заменить деталь KL-8090 на деталь новой редакции KL-8090-R2.",
+   "meta": {}
+  },
+  {
+   "fact_id": "kl500-bulletin#sb:deadline",
+   "doc_id": "kl500-bulletin",
+   "page": 1,
+   "bbox": [
+    49.0,
+    165.7,
+    546.28,
+    181.2
+   ],
+   "kind": "text",
+   "anchor": "23.04.2025",
+   "text": "Срок выполнения: до 23.04.2025.",
+   "meta": {}
+  }
+ ]
+}

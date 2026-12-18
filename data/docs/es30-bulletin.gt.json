@@ -1,0 +1,75 @@
+{
+ "doc_id": "es30-bulletin",
+ "file": "es30-bulletin.pdf",
+ "title": "Сервисный бюллетень SB-ES-30",
+ "model": "ES-30",
+ "lang": "kk",
+ "kind": "bulletin",
+ "scanned": true,
+ "has_schematic": false,
+ "pages": 1,
+ "sha256": "aea6e3a57e6f3c631e15756158b55552093932cdac22cf108c60f37adf603ee4",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "es30-bulletin#sb:scope",
+   "doc_id": "es30-bulletin",
+   "page": 1,
+   "bbox": [
+    49.0,
+    102.7,
+    546.28,
+    118.2
+   ],
+   "kind": "text",
+   "anchor": "ES03272",
+   "text": "Қолданылу аясы: эскалатор ES-30, зауыттық нөмірлері ES03272–ES03859.",
+   "meta": {}
+  },
+  {
+   "fact_id": "es30-bulletin#sb:cause",
+   "doc_id": "es30-bulletin",
+   "page": 1,
+   "bbox": [
+    49.0,
+    119.2,
+    546.28,
+    134.7
+   ],
+   "kind": "text",
+   "anchor": "E-23",
+   "text": "Себебі: «Жетек шынжыры» (ES-1119) бөлшегі істен шығуы мүмкін, E-23 қате коды шығады.",
+   "meta": {}
+  },
+  {
+   "fact_id": "es30-bulletin#sb:action",
+   "doc_id": "es30-bulletin",
+   "page": 1,
+   "bbox": [
+    49.0,
+    135.7,
+    546.28,
+    151.2
+   ],
+   "kind": "text",
+   "anchor": "ES-1119-R2",
+   "text": "Қажетті әрекет: ES-1119 бөлшегін жаңа редакциядағы ES-1119-R2 бөлшегіне ауыстыру.",
+   "meta": {}
+  },
+  {
+   "fact_id": "es30-bulletin#sb:deadline",
+   "doc_id": "es30-bulletin",
+   "page": 1,
+   "bbox": [
+    49.0,
+    152.2,
+    546.28,
+    167.7
+   ],
+   "kind": "text",
+   "anchor": "28.05.2025",
+   "text": "Орындау мерзімі: 28.05.2025 дейін.",
+   "meta": {}
+  }
+ ]
+}

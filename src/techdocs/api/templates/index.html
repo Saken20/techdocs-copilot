@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechDocs Copilot</title>
+  <link rel="stylesheet" href="/static/app.css">
+  <script src="/static/vendor/htmx.min.js"></script>
+</head>
+<body>
+<main class="layout">
+  <section class="chat">
+    <header>
+      <h1>TechDocs Copilot</h1>
+      <span class="muted">{{ docs|length }} документов · kk / ru / en</span>
+    </header>
+    <div id="chat" class="messages" aria-live="polite">
+      <div class="msg bot">Спросите про код ошибки, деталь, схему или процедуру. Например: «Что означает E-32 на LF-1000 и как её устранить?»</div>
+    </div>
+    <form class="ask" hx-post="/ui/ask" hx-target="#chat" hx-swap="beforeend"
+          hx-on::before-request="addUserMsg(this)" hx-on::after-request="this.reset(); scrollChat()"
+          hx-indicator="#spinner">
+      <input name="question" placeholder="Вопрос / Сұрақ / Question" required minlength="2" maxlength="1000" autocomplete="off">
+      <select name="pipeline" title="retrieval pipeline">
+        {% for p in pipelines %}<option value="{{ p }}" {% if p == default %}selected{% endif %}>{{ p }}</option>{% endfor %}
+      </select>
+      <button type="submit">Спросить</button>
+      <button type="button" id="mic" title="Голосовой вопрос (нажмите, говорите, нажмите снова)">🎤</button>
+      <span id="spinner" class="htmx-indicator">…</span>
+    </form>
+  </section>
+  <section class="viewer">
+    <div class="viewer-bar"><span id="doc-title" class="muted">Нажмите на ссылку-цитату, чтобы открыть источник</span></div>
+    <div id="page-wrap" class="page-wrap"><canvas id="page"></canvas><div id="hl" class="hl" hidden></div></div>
+  </section>
+</main>
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>

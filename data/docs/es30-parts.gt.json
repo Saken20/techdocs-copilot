@@ -1,0 +1,243 @@
+{
+ "doc_id": "es30-parts",
+ "file": "es30-parts.pdf",
+ "title": "ES-30. Каталог запасных частей",
+ "model": "ES-30",
+ "lang": "ru",
+ "kind": "parts",
+ "scanned": false,
+ "has_schematic": false,
+ "pages": 1,
+ "sha256": "6cf81b8786ae859cb79b1a0c7293f50dacef875ef7db2301a44fa605c2a4adce",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "es30-parts#part:ES-9472",
+   "doc_id": "es30-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    132.25,
+    546.28,
+    150.3
+   ],
+   "kind": "table_row",
+   "anchor": "ES-9472",
+   "text": "ES-9472 | Приводной двигатель | ES-A1 Главный привод | 1 | 6",
+   "meta": {
+    "model": "ES-30",
+    "part": "ES-9472",
+    "assembly": "ES-A1"
+   }
+  },
+  {
+   "fact_id": "es30-parts#part:ES-7583",
+   "doc_id": "es30-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    148.3,
+    546.28,
+    166.35
+   ],
+   "kind": "table_row",
+   "anchor": "ES-7583",
+   "text": "ES-7583 | Редуктор | ES-A1 Главный привод | 1 | 6",
+   "meta": {
+    "model": "ES-30",
+    "part": "ES-7583",
+    "assembly": "ES-A1"
+   }
+  },
+  {
+   "fact_id": "es30-parts#part:ES-1119",
+   "doc_id": "es30-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    164.35,
+    546.28,
+    182.4
+   ],
+   "kind": "table_row",
+   "anchor": "ES-1119",
+   "text": "ES-1119 | Приводная цепь | ES-A1 Главный привод | 1 | 24",
+   "meta": {
+    "model": "ES-30",
+    "part": "ES-1119",
+    "assembly": "ES-A1"
+   }
+  },
+  {
+   "fact_id": "es30-parts#part:ES-2674",
+   "doc_id": "es30-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    180.4,
+    546.28,
+    198.45
+   ],
+   "kind": "table_row",
+   "anchor": "ES-2674",
+   "text": "ES-2674 | Лента поручня | ES-A2 Поручень | 1 | 36",
+   "meta": {
+    "model": "ES-30",
+    "part": "ES-2674",
+    "assembly": "ES-A2"
+   }
+  },
+  {
+   "fact_id": "es30-parts#part:ES-4006",
+   "doc_id": "es30-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    196.45,
+    546.28,
+    214.5
+   ],
+   "kind": "table_row",
+   "anchor": "ES-4006",
+   "text": "ES-4006 | Датчик скорости поручня | ES-A2 Поручень | 4 | 24",
+   "meta": {
+    "model": "ES-30",
+    "part": "ES-4006",
+    "assembly": "ES-A2"
+   }
+  },
+  {
+   "fact_id": "es30-parts#part:ES-4361",
+   "doc_id": "es30-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    212.5,
+    546.28,
+    230.55
+   ],
+   "kind": "table_row",
+   "anchor": "ES-4361",
+   "text": "ES-4361 | Фрикционное колесо | ES-A2 Поручень | 2 | 36",
+   "meta": {
+    "model": "ES-30",
+    "part": "ES-4361",
+    "assembly": "ES-A2"
+   }
+  },
+  {
+   "fact_id": "es30-parts#part:ES-1281",
+   "doc_id": "es30-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    228.55,
+    546.28,
+    246.6
+   ],
+   "kind": "table_row",
+   "anchor": "ES-1281",
+   "text": "ES-1281 | Ступень | ES-A3 Ступенчатое полотно | 1 | 12",
+   "meta": {
+    "model": "ES-30",
+    "part": "ES-1281",
+    "assembly": "ES-A3"
+   }
+  },
+  {
+   "fact_id": "es30-parts#part:ES-7769",
+   "doc_id": "es30-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    244.6,
+    546.28,
+    262.65
+   ],
+   "kind": "table_row",
+   "anchor": "ES-7769",
+   "text": "ES-7769 | Ступенчатая цепь | ES-A3 Ступенчатое полотно | 4 | 6",
+   "meta": {
+    "model": "ES-30",
+    "part": "ES-7769",
+    "assembly": "ES-A3"
+   }
+  },
+  {
+   "fact_id": "es30-parts#part:ES-1951",
+   "doc_id": "es30-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    260.65,
+    546.28,
+    278.7
+   ],
+   "kind": "table_row",
+   "anchor": "ES-1951",
+   "text": "ES-1951 | Датчик провисания ступени | ES-A3 Ступенчатое полотно | 1 | 6",
+   "meta": {
+    "model": "ES-30",
+    "part": "ES-1951",
+    "assembly": "ES-A3"
+   }
+  },
+  {
+   "fact_id": "es30-parts#part:ES-7445",
+   "doc_id": "es30-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    276.7,
+    546.28,
+    294.75
+   ],
+   "kind": "table_row",
+   "anchor": "ES-7445",
+   "text": "ES-7445 | Кнопка аварийной остановки | ES-A4 Система безопасности | 2 | 36",
+   "meta": {
+    "model": "ES-30",
+    "part": "ES-7445",
+    "assembly": "ES-A4"
+   }
+  },
+  {
+   "fact_id": "es30-parts#part:ES-5175",
+   "doc_id": "es30-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    292.75,
+    546.28,
+    310.8
+   ],
+   "kind": "table_row",
+   "anchor": "ES-5175",
+   "text": "ES-5175 | Контроллер безопасности | ES-A4 Система безопасности | 1 | 36",
+   "meta": {
+    "model": "ES-30",
+    "part": "ES-5175",
+    "assembly": "ES-A4"
+   }
+  },
+  {
+   "fact_id": "es30-parts#part:ES-7696",
+   "doc_id": "es30-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    308.8,
+    546.28,
+    326.85
+   ],
+   "kind": "table_row",
+   "anchor": "ES-7696",
+   "text": "ES-7696 | Датчик гребёнки | ES-A4 Система безопасности | 1 | 24",
+   "meta": {
+    "model": "ES-30",
+    "part": "ES-7696",
+    "assembly": "ES-A4"
+   }
+  }
+ ]
+}

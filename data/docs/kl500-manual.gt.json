@@ -1,0 +1,237 @@
+{
+ "doc_id": "kl500-manual",
+ "file": "kl500-manual.pdf",
+ "title": "KL-500. Руководство по эксплуатации",
+ "model": "KL-500",
+ "lang": "ru",
+ "kind": "manual",
+ "scanned": false,
+ "has_schematic": false,
+ "pages": 1,
+ "sha256": "96e0e523be9cd71c9f82517f1df069e740239b42ee39fe6cd270ee678f1ec111",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "kl500-manual#asm:KL-A1",
+   "doc_id": "kl500-manual",
+   "page": 1,
+   "bbox": [
+    49.0,
+    178.5,
+    546.28,
+    207.5
+   ],
+   "kind": "text",
+   "anchor": "KL-A1",
+   "text": "KL-A1 — узел «Приводная станция»: Мотор-редуктор (KL-1646); Приводной барабан (KL-6577); Муфта (KL-7378).",
+   "meta": {
+    "model": "KL-500",
+    "assembly": "KL-A1"
+   }
+  },
+  {
+   "fact_id": "kl500-manual#asm:KL-A2",
+   "doc_id": "kl500-manual",
+   "page": 1,
+   "bbox": [
+    49.0,
+    208.5,
+    546.28,
+    237.5
+   ],
+   "kind": "text",
+   "anchor": "KL-A2",
+   "text": "KL-A2 — узел «Конвейерная лента»: Лента резинотканевая (KL-8090); Роликоопора (KL-4765); Очиститель ленты (KL-2841).",
+   "meta": {
+    "model": "KL-500",
+    "assembly": "KL-A2"
+   }
+  },
+  {
+   "fact_id": "kl500-manual#asm:KL-A3",
+   "doc_id": "kl500-manual",
+   "page": 1,
+   "bbox": [
+    49.0,
+    238.5,
+    546.28,
+    267.5
+   ],
+   "kind": "text",
+   "anchor": "KL-A3",
+   "text": "KL-A3 — узел «Натяжная станция»: Натяжной винт (KL-9049); Хвостовой барабан (KL-5582); Датчик схода ленты (KL-7994).",
+   "meta": {
+    "model": "KL-500",
+    "assembly": "KL-A3"
+   }
+  },
+  {
+   "fact_id": "kl500-manual#asm:KL-A4",
+   "doc_id": "kl500-manual",
+   "page": 1,
+   "bbox": [
+    49.0,
+    268.5,
+    546.28,
+    297.5
+   ],
+   "kind": "text",
+   "anchor": "KL-A4",
+   "text": "KL-A4 — узел «Система управления»: Частотный преобразователь (KL-5540); Тросовый выключатель (KL-9026); Датчик скорости ленты (KL-3435).",
+   "meta": {
+    "model": "KL-500",
+    "assembly": "KL-A4"
+   }
+  },
+  {
+   "fact_id": "kl500-manual#param:width",
+   "doc_id": "kl500-manual",
+   "page": 1,
+   "bbox": [
+    49.0,
+    338.95,
+    546.28,
+    357.0
+   ],
+   "kind": "table_row",
+   "anchor": "500 мм",
+   "text": "Ширина ленты | 500 мм",
+   "meta": {}
+  },
+  {
+   "fact_id": "kl500-manual#param:speed",
+   "doc_id": "kl500-manual",
+   "page": 1,
+   "bbox": [
+    49.0,
+    355.0,
+    546.28,
+    373.05
+   ],
+   "kind": "table_row",
+   "anchor": "1,6 м/с",
+   "text": "Скорость ленты | 1,6 м/с",
+   "meta": {}
+  },
+  {
+   "fact_id": "kl500-manual#param:length",
+   "doc_id": "kl500-manual",
+   "page": 1,
+   "bbox": [
+    49.0,
+    371.05,
+    546.28,
+    389.1
+   ],
+   "kind": "table_row",
+   "anchor": "40 м",
+   "text": "Длина конвейера | 40 м",
+   "meta": {}
+  },
+  {
+   "fact_id": "kl500-manual#param:power",
+   "doc_id": "kl500-manual",
+   "page": 1,
+   "bbox": [
+    49.0,
+    387.1,
+    546.28,
+    405.15
+   ],
+   "kind": "table_row",
+   "anchor": "15 кВт",
+   "text": "Мощность привода | 15 кВт",
+   "meta": {}
+  },
+  {
+   "fact_id": "kl500-manual#param:capacity",
+   "doc_id": "kl500-manual",
+   "page": 1,
+   "bbox": [
+    49.0,
+    403.15,
+    546.28,
+    421.2
+   ],
+   "kind": "table_row",
+   "anchor": "250 т/ч",
+   "text": "Производительность | 250 т/ч",
+   "meta": {}
+  },
+  {
+   "fact_id": "kl500-manual#param:tension",
+   "doc_id": "kl500-manual",
+   "page": 1,
+   "bbox": [
+    49.0,
+    419.2,
+    546.28,
+    437.25
+   ],
+   "kind": "table_row",
+   "anchor": "12 кН",
+   "text": "Натяжение ленты | 12 кН",
+   "meta": {}
+  },
+  {
+   "fact_id": "kl500-manual#text:temp",
+   "doc_id": "kl500-manual",
+   "page": 1,
+   "bbox": [
+    49.0,
+    467.65,
+    546.28,
+    496.65
+   ],
+   "kind": "text",
+   "anchor": "5",
+   "text": "Эксплуатация KL-500 допускается при температуре окружающего воздуха от 5 до +40 °C и относительной влажности не более 80 %.",
+   "meta": {}
+  },
+  {
+   "fact_id": "kl500-manual#text:to1",
+   "doc_id": "kl500-manual",
+   "page": 1,
+   "bbox": [
+    49.0,
+    589.95,
+    546.28,
+    605.45
+   ],
+   "kind": "text",
+   "anchor": "45 дней",
+   "text": "Техническое обслуживание ТО-1 проводится каждые 45 дней по процедуре P-KL-05.",
+   "meta": {}
+  },
+  {
+   "fact_id": "kl500-manual#text:to2",
+   "doc_id": "kl500-manual",
+   "page": 1,
+   "bbox": [
+    49.0,
+    606.45,
+    546.28,
+    635.45
+   ],
+   "kind": "text",
+   "anchor": "180 дней",
+   "text": "Техническое обслуживание ТО-2 проводится каждые 180 дней и включает проверку всех узлов по процедурам раздела «Процедуры ТО».",
+   "meta": {}
+  },
+  {
+   "fact_id": "kl500-manual#text:warranty",
+   "doc_id": "kl500-manual",
+   "page": 1,
+   "bbox": [
+    49.0,
+    660.85,
+    546.28,
+    689.85
+   ],
+   "kind": "text",
+   "anchor": "36 месяцев",
+   "text": "Гарантийный срок на KL-500 составляет 36 месяцев с даты ввода в эксплуатацию при соблюдении требований настоящего руководства.",
+   "meta": {}
+  }
+ ]
+}

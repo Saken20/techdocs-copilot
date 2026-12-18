@@ -1,0 +1,249 @@
+{
+ "doc_id": "lf1000-guide-en",
+ "file": "lf1000-guide-en.pdf",
+ "title": "LF-1000 Quick Reference",
+ "model": "LF-1000",
+ "lang": "en",
+ "kind": "guide",
+ "scanned": false,
+ "has_schematic": false,
+ "pages": 1,
+ "sha256": "89232f59058d4dd3e22d4dc1b0d2cdbaf8c838b199fe77e215b327bfa5912ded",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "lf1000-guide-en#code:E-20",
+   "doc_id": "lf1000-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    143.15,
+    546.28,
+    161.2
+   ],
+   "kind": "table_row",
+   "anchor": "E-20",
+   "text": "E-20 | Response timeout: door closed sensor | Follow procedure P-LF-01",
+   "meta": {
+    "model": "LF-1000",
+    "code": "E-20"
+   }
+  },
+  {
+   "fact_id": "lf1000-guide-en#code:E-26",
+   "doc_id": "lf1000-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    159.2,
+    546.28,
+    177.25
+   ],
+   "kind": "table_row",
+   "anchor": "E-26",
+   "text": "E-26 | Overheating: door toothed belt | Follow procedure P-LF-01",
+   "meta": {
+    "model": "LF-1000",
+    "code": "E-26"
+   }
+  },
+  {
+   "fact_id": "lf1000-guide-en#code:E-32",
+   "doc_id": "lf1000-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    175.25,
+    546.28,
+    193.3
+   ],
+   "kind": "table_row",
+   "anchor": "E-32",
+   "text": "E-32 | No signal: hoist motor | Follow procedure P-LF-02",
+   "meta": {
+    "model": "LF-1000",
+    "code": "E-32"
+   }
+  },
+  {
+   "fact_id": "lf1000-guide-en#code:E-48",
+   "doc_id": "lf1000-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    191.3,
+    546.28,
+    209.35
+   ],
+   "kind": "table_row",
+   "anchor": "E-48",
+   "text": "E-48 | Excessive wear: electromagnetic brake | Follow procedure P-LF-02",
+   "meta": {
+    "model": "LF-1000",
+    "code": "E-48"
+   }
+  },
+  {
+   "fact_id": "lf1000-guide-en#code:E-51",
+   "doc_id": "lf1000-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    207.35,
+    546.28,
+    225.4
+   ],
+   "kind": "table_row",
+   "anchor": "E-51",
+   "text": "E-51 | Jamming: main control board | Follow procedure P-LF-03",
+   "meta": {
+    "model": "LF-1000",
+    "code": "E-51"
+   }
+  },
+  {
+   "fact_id": "lf1000-guide-en#code:E-52",
+   "doc_id": "lf1000-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    223.4,
+    546.28,
+    241.45
+   ],
+   "kind": "table_row",
+   "anchor": "E-52",
+   "text": "E-52 | Overcurrent: 24 V power supply | Follow procedure P-LF-03",
+   "meta": {
+    "model": "LF-1000",
+    "code": "E-52"
+   }
+  },
+  {
+   "fact_id": "lf1000-guide-en#code:E-55",
+   "doc_id": "lf1000-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    239.45,
+    546.28,
+    257.5
+   ],
+   "kind": "table_row",
+   "anchor": "E-55",
+   "text": "E-55 | Undervoltage: safety gear switch | Follow procedure P-LF-04",
+   "meta": {
+    "model": "LF-1000",
+    "code": "E-55"
+   }
+  },
+  {
+   "fact_id": "lf1000-guide-en#code:E-59",
+   "doc_id": "lf1000-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    255.5,
+    546.28,
+    273.55
+   ],
+   "kind": "table_row",
+   "anchor": "E-59",
+   "text": "E-59 | Calibration error: overspeed governor | Follow procedure P-LF-04",
+   "meta": {
+    "model": "LF-1000",
+    "code": "E-59"
+   }
+  },
+  {
+   "fact_id": "lf1000-guide-en#param:load",
+   "doc_id": "lf1000-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    320.0,
+    546.28,
+    338.05
+   ],
+   "kind": "table_row",
+   "anchor": "1000 кг",
+   "text": "Rated load | 1000 кг",
+   "meta": {}
+  },
+  {
+   "fact_id": "lf1000-guide-en#param:speed",
+   "doc_id": "lf1000-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    336.05,
+    546.28,
+    354.1
+   ],
+   "kind": "table_row",
+   "anchor": "1,0 м/с",
+   "text": "Rated speed | 1,0 м/с",
+   "meta": {}
+  },
+  {
+   "fact_id": "lf1000-guide-en#param:supply",
+   "doc_id": "lf1000-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    352.1,
+    546.28,
+    370.15
+   ],
+   "kind": "table_row",
+   "anchor": "380 В, 50 Гц",
+   "text": "Supply voltage | 380 В, 50 Гц",
+   "meta": {}
+  },
+  {
+   "fact_id": "lf1000-guide-en#param:power",
+   "doc_id": "lf1000-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    368.15,
+    546.28,
+    386.2
+   ],
+   "kind": "table_row",
+   "anchor": "7,5 кВт",
+   "text": "Hoist motor power | 7,5 кВт",
+   "meta": {}
+  },
+  {
+   "fact_id": "lf1000-guide-en#param:stops",
+   "doc_id": "lf1000-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    384.2,
+    546.28,
+    402.25
+   ],
+   "kind": "table_row",
+   "anchor": "16",
+   "text": "Maximum number of stops | 16",
+   "meta": {}
+  },
+  {
+   "fact_id": "lf1000-guide-en#param:trip",
+   "doc_id": "lf1000-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    400.25,
+    546.28,
+    418.3
+   ],
+   "kind": "table_row",
+   "anchor": "18 А",
+   "text": "Protection trip current | 18 А",
+   "meta": {}
+  }
+ ]
+}

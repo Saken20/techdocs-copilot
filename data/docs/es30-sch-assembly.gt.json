@@ -1,0 +1,159 @@
+{
+ "doc_id": "es30-sch-assembly",
+ "file": "es30-sch-assembly.pdf",
+ "title": "ES-30. Сборочная схема узла «Главный привод»",
+ "model": "ES-30",
+ "lang": "ru",
+ "kind": "schematic",
+ "scanned": false,
+ "has_schematic": true,
+ "pages": 1,
+ "sha256": "3206b38ae129099f0d0c2f191f94968bfb8d194ca233f785ec064046dee14639",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "es30-sch-assembly#pos:1",
+   "doc_id": "es30-sch-assembly",
+   "page": 1,
+   "bbox": [
+    79.0,
+    140.89,
+    321.0,
+    322.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "1",
+   "text": "поз. 1 — Приводной двигатель",
+   "meta": {
+    "label": "поз. 1",
+    "pn": "ES-9472"
+   }
+  },
+  {
+   "fact_id": "es30-sch-assembly#pos:2",
+   "doc_id": "es30-sch-assembly",
+   "page": 1,
+   "bbox": [
+    364.0,
+    130.89,
+    511.0,
+    297.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "2",
+   "text": "поз. 2 — Редуктор",
+   "meta": {
+    "label": "поз. 2",
+    "pn": "ES-7583"
+   }
+  },
+  {
+   "fact_id": "es30-sch-assembly#pos:3",
+   "doc_id": "es30-sch-assembly",
+   "page": 1,
+   "bbox": [
+    299.0,
+    370.89,
+    511.0,
+    452.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "3",
+   "text": "поз. 3 — Приводная цепь",
+   "meta": {
+    "label": "поз. 3",
+    "pn": "ES-1119"
+   }
+  },
+  {
+   "fact_id": "es30-sch-assembly#pos:4",
+   "doc_id": "es30-sch-assembly",
+   "page": 1,
+   "bbox": [
+    69.0,
+    370.89,
+    171.0,
+    472.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "4",
+   "text": "поз. 4 — Крепёжный комплект",
+   "meta": {
+    "label": "поз. 4",
+    "pn": "ES-KIT-A1"
+   }
+  },
+  {
+   "fact_id": "es30-sch-assembly#legend:pos1",
+   "doc_id": "es30-sch-assembly",
+   "page": 1,
+   "bbox": [
+    49.0,
+    566.94,
+    546.28,
+    584.99
+   ],
+   "kind": "legend_row",
+   "anchor": "1",
+   "text": "1 | Приводной двигатель | ES-9472 | 1",
+   "meta": {
+    "label": "поз. 1",
+    "pn": "ES-9472"
+   }
+  },
+  {
+   "fact_id": "es30-sch-assembly#legend:pos2",
+   "doc_id": "es30-sch-assembly",
+   "page": 1,
+   "bbox": [
+    49.0,
+    582.99,
+    546.28,
+    601.04
+   ],
+   "kind": "legend_row",
+   "anchor": "2",
+   "text": "2 | Редуктор | ES-7583 | 1",
+   "meta": {
+    "label": "поз. 2",
+    "pn": "ES-7583"
+   }
+  },
+  {
+   "fact_id": "es30-sch-assembly#legend:pos3",
+   "doc_id": "es30-sch-assembly",
+   "page": 1,
+   "bbox": [
+    49.0,
+    599.04,
+    546.28,
+    617.09
+   ],
+   "kind": "legend_row",
+   "anchor": "3",
+   "text": "3 | Приводная цепь | ES-1119 | 1",
+   "meta": {
+    "label": "поз. 3",
+    "pn": "ES-1119"
+   }
+  },
+  {
+   "fact_id": "es30-sch-assembly#legend:pos4",
+   "doc_id": "es30-sch-assembly",
+   "page": 1,
+   "bbox": [
+    49.0,
+    615.09,
+    546.28,
+    633.14
+   ],
+   "kind": "legend_row",
+   "anchor": "4",
+   "text": "4 | Крепёжный комплект | ES-KIT-A1 | 1",
+   "meta": {
+    "label": "поз. 4",
+    "pn": "ES-KIT-A1"
+   }
+  }
+ ]
+}

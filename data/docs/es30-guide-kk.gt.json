@@ -1,0 +1,159 @@
+{
+ "doc_id": "es30-guide-kk",
+ "file": "es30-guide-kk.pdf",
+ "title": "ES-30 — қысқаша нұсқаулық",
+ "model": "ES-30",
+ "lang": "kk",
+ "kind": "guide",
+ "scanned": false,
+ "has_schematic": false,
+ "pages": 1,
+ "sha256": "987a09a904a1443316168b663cee7b1ac8a593088619d9ff4ec2a508138d1418",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "es30-guide-kk#code:E-17",
+   "doc_id": "es30-guide-kk",
+   "page": 1,
+   "bbox": [
+    49.0,
+    143.15,
+    546.28,
+    161.2
+   ],
+   "kind": "table_row",
+   "anchor": "E-17",
+   "text": "E-17 | Калибрлеу қатесі: редуктор | P-ES-01 процедурасын орындаңыз",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-17"
+   }
+  },
+  {
+   "fact_id": "es30-guide-kk#code:E-23",
+   "doc_id": "es30-guide-kk",
+   "page": 1,
+   "bbox": [
+    49.0,
+    159.2,
+    546.28,
+    177.25
+   ],
+   "kind": "table_row",
+   "anchor": "E-23",
+   "text": "E-23 | Қызып кету: жетек шынжыры | P-ES-01 процедурасын орындаңыз",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-23"
+   }
+  },
+  {
+   "fact_id": "es30-guide-kk#code:E-24",
+   "doc_id": "es30-guide-kk",
+   "page": 1,
+   "bbox": [
+    49.0,
+    175.25,
+    546.28,
+    193.3
+   ],
+   "kind": "table_row",
+   "anchor": "E-24",
+   "text": "E-24 | Ток шамадан асты: фрикциялық дөңгелек | P-ES-02 процедурасын орындаңыз",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-24"
+   }
+  },
+  {
+   "fact_id": "es30-guide-kk#code:E-28",
+   "doc_id": "es30-guide-kk",
+   "page": 1,
+   "bbox": [
+    49.0,
+    191.3,
+    546.28,
+    209.35
+   ],
+   "kind": "table_row",
+   "anchor": "E-28",
+   "text": "E-28 | Сигнал жоқ: тұтқа жылдамдығы датчигі | P-ES-02 процедурасын орындаңыз",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-28"
+   }
+  },
+  {
+   "fact_id": "es30-guide-kk#code:E-38",
+   "doc_id": "es30-guide-kk",
+   "page": 1,
+   "bbox": [
+    49.0,
+    207.35,
+    546.28,
+    225.4
+   ],
+   "kind": "table_row",
+   "anchor": "E-38",
+   "text": "E-38 | Кернеу төмен: баспалдақ салбырау датчигі | P-ES-03 процедурасын орындаңыз",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-38"
+   }
+  },
+  {
+   "fact_id": "es30-guide-kk#code:E-44",
+   "doc_id": "es30-guide-kk",
+   "page": 1,
+   "bbox": [
+    49.0,
+    223.4,
+    546.28,
+    241.45
+   ],
+   "kind": "table_row",
+   "anchor": "E-44",
+   "text": "E-44 | Іске қосылу уақыты асты: баспалдақ шынжыры | P-ES-03 процедурасын орындаңыз",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-44"
+   }
+  },
+  {
+   "fact_id": "es30-guide-kk#code:E-46",
+   "doc_id": "es30-guide-kk",
+   "page": 1,
+   "bbox": [
+    49.0,
+    239.45,
+    546.28,
+    257.5
+   ],
+   "kind": "table_row",
+   "anchor": "E-46",
+   "text": "E-46 | Шамадан тыс тозу: тарақ датчигі | P-ES-04 процедурасын орындаңыз",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-46"
+   }
+  },
+  {
+   "fact_id": "es30-guide-kk#code:E-57",
+   "doc_id": "es30-guide-kk",
+   "page": 1,
+   "bbox": [
+    49.0,
+    255.5,
+    546.28,
+    273.55
+   ],
+   "kind": "table_row",
+   "anchor": "E-57",
+   "text": "E-57 | Кептеліп қалу: апаттық тоқтату түймесі | P-ES-04 процедурасын орындаңыз",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-57"
+   }
+  }
+ ]
+}

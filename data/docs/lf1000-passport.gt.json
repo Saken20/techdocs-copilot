@@ -1,0 +1,90 @@
+{
+ "doc_id": "lf1000-passport",
+ "file": "lf1000-passport.pdf",
+ "title": "Паспорт лифта LF-1000 (копия)",
+ "model": "LF-1000",
+ "lang": "ru",
+ "kind": "form",
+ "scanned": true,
+ "has_schematic": false,
+ "pages": 1,
+ "sha256": "914fb46d62bdfaebbba9a244f6a6589f5d99a6b9ac506f5ca8445d19df729daa",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "lf1000-passport#field:serial",
+   "doc_id": "lf1000-passport",
+   "page": 1,
+   "bbox": [
+    49.0,
+    104.2,
+    546.28,
+    124.2
+   ],
+   "kind": "table_row",
+   "anchor": "LF01234",
+   "text": "Заводской номер | LF01234",
+   "meta": {}
+  },
+  {
+   "fact_id": "lf1000-passport#field:made",
+   "doc_id": "lf1000-passport",
+   "page": 1,
+   "bbox": [
+    49.0,
+    122.2,
+    546.28,
+    142.2
+   ],
+   "kind": "table_row",
+   "anchor": "14.03.2023",
+   "text": "Дата изготовления | 14.03.2023",
+   "meta": {}
+  },
+  {
+   "fact_id": "lf1000-passport#field:stops",
+   "doc_id": "lf1000-passport",
+   "page": 1,
+   "bbox": [
+    49.0,
+    140.2,
+    546.28,
+    160.2
+   ],
+   "kind": "table_row",
+   "anchor": "9",
+   "text": "Число остановок на объекте | 9",
+   "meta": {}
+  },
+  {
+   "fact_id": "lf1000-passport#field:inspection",
+   "doc_id": "lf1000-passport",
+   "page": 1,
+   "bbox": [
+    49.0,
+    158.2,
+    546.28,
+    178.2
+   ],
+   "kind": "table_row",
+   "anchor": "21.04.2024",
+   "text": "Дата технического освидетельствования | 21.04.2024",
+   "meta": {}
+  },
+  {
+   "fact_id": "lf1000-passport#field:maker",
+   "doc_id": "lf1000-passport",
+   "page": 1,
+   "bbox": [
+    49.0,
+    176.2,
+    546.28,
+    196.2
+   ],
+   "kind": "table_row",
+   "anchor": "ТОО «Синтетик Лифт» (вымышленное)",
+   "text": "Изготовитель | ТОО «Синтетик Лифт» (вымышленное)",
+   "meta": {}
+  }
+ ]
+}

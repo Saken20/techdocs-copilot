@@ -1,0 +1,249 @@
+{
+ "doc_id": "kv220-guide-en",
+ "file": "kv220-guide-en.pdf",
+ "title": "KV-220 Quick Reference",
+ "model": "KV-220",
+ "lang": "en",
+ "kind": "guide",
+ "scanned": false,
+ "has_schematic": false,
+ "pages": 1,
+ "sha256": "5797a81088655c3ca946eb1561635902d8f169abaecc098940cabf2e647263eb",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "kv220-guide-en#code:E-15",
+   "doc_id": "kv220-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    143.15,
+    546.28,
+    161.2
+   ],
+   "kind": "table_row",
+   "anchor": "E-15",
+   "text": "E-15 | Jamming: rotor bearing | Follow procedure P-KV-01",
+   "meta": {
+    "model": "KV-220",
+    "code": "E-15"
+   }
+  },
+  {
+   "fact_id": "kv220-guide-en#code:E-21",
+   "doc_id": "kv220-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    159.2,
+    546.28,
+    177.25
+   ],
+   "kind": "table_row",
+   "anchor": "E-21",
+   "text": "E-21 | Overheating: inlet valve | Follow procedure P-KV-01",
+   "meta": {
+    "model": "KV-220",
+    "code": "E-21"
+   }
+  },
+  {
+   "fact_id": "kv220-guide-en#code:E-28",
+   "doc_id": "kv220-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    175.25,
+    546.28,
+    193.3
+   ],
+   "kind": "table_row",
+   "anchor": "E-28",
+   "text": "E-28 | Undervoltage: cooler fan | Follow procedure P-KV-02",
+   "meta": {
+    "model": "KV-220",
+    "code": "E-28"
+   }
+  },
+  {
+   "fact_id": "kv220-guide-en#code:E-41",
+   "doc_id": "kv220-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    191.3,
+    546.28,
+    209.35
+   ],
+   "kind": "table_row",
+   "anchor": "E-41",
+   "text": "E-41 | Overcurrent: oil cooler | Follow procedure P-KV-02",
+   "meta": {
+    "model": "KV-220",
+    "code": "E-41"
+   }
+  },
+  {
+   "fact_id": "kv220-guide-en#code:E-48",
+   "doc_id": "kv220-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    207.35,
+    546.28,
+    225.4
+   ],
+   "kind": "table_row",
+   "anchor": "E-48",
+   "text": "E-48 | Excessive wear: oil filter | Follow procedure P-KV-03",
+   "meta": {
+    "model": "KV-220",
+    "code": "E-48"
+   }
+  },
+  {
+   "fact_id": "kv220-guide-en#code:E-49",
+   "doc_id": "kv220-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    223.4,
+    546.28,
+    241.45
+   ],
+   "kind": "table_row",
+   "anchor": "E-49",
+   "text": "E-49 | No signal: oil pressure sensor | Follow procedure P-KV-03",
+   "meta": {
+    "model": "KV-220",
+    "code": "E-49"
+   }
+  },
+  {
+   "fact_id": "kv220-guide-en#code:E-50",
+   "doc_id": "kv220-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    239.45,
+    546.28,
+    257.5
+   ],
+   "kind": "table_row",
+   "anchor": "E-50",
+   "text": "E-50 | Response timeout: star-delta starter | Follow procedure P-KV-04",
+   "meta": {
+    "model": "KV-220",
+    "code": "E-50"
+   }
+  },
+  {
+   "fact_id": "kv220-guide-en#code:E-56",
+   "doc_id": "kv220-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    255.5,
+    546.28,
+    273.55
+   ],
+   "kind": "table_row",
+   "anchor": "E-56",
+   "text": "E-56 | Calibration error: discharge temperature sensor | Follow procedure P-KV-04",
+   "meta": {
+    "model": "KV-220",
+    "code": "E-56"
+   }
+  },
+  {
+   "fact_id": "kv220-guide-en#param:flow",
+   "doc_id": "kv220-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    320.0,
+    546.28,
+    338.05
+   ],
+   "kind": "table_row",
+   "anchor": "22 м³/мин",
+   "text": "Free air delivery | 22 м³/мин",
+   "meta": {}
+  },
+  {
+   "fact_id": "kv220-guide-en#param:pressure",
+   "doc_id": "kv220-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    336.05,
+    546.28,
+    354.1
+   ],
+   "kind": "table_row",
+   "anchor": "8 бар",
+   "text": "Working pressure | 8 бар",
+   "meta": {}
+  },
+  {
+   "fact_id": "kv220-guide-en#param:power",
+   "doc_id": "kv220-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    352.1,
+    546.28,
+    370.15
+   ],
+   "kind": "table_row",
+   "anchor": "132 кВт",
+   "text": "Motor power | 132 кВт",
+   "meta": {}
+  },
+  {
+   "fact_id": "kv220-guide-en#param:oil",
+   "doc_id": "kv220-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    368.15,
+    546.28,
+    386.2
+   ],
+   "kind": "table_row",
+   "anchor": "60 л",
+   "text": "Oil capacity | 60 л",
+   "meta": {}
+  },
+  {
+   "fact_id": "kv220-guide-en#param:tmax",
+   "doc_id": "kv220-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    384.2,
+    546.28,
+    402.25
+   ],
+   "kind": "table_row",
+   "anchor": "105 °C",
+   "text": "Maximum discharge temperature | 105 °C",
+   "meta": {}
+  },
+  {
+   "fact_id": "kv220-guide-en#param:noise",
+   "doc_id": "kv220-guide-en",
+   "page": 1,
+   "bbox": [
+    49.0,
+    400.25,
+    546.28,
+    418.3
+   ],
+   "kind": "table_row",
+   "anchor": "72 дБ(А)",
+   "text": "Noise level | 72 дБ(А)",
+   "meta": {}
+  }
+ ]
+}

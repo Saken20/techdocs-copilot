@@ -1,0 +1,237 @@
+{
+ "doc_id": "es30-sch-sensors",
+ "file": "es30-sch-sensors.pdf",
+ "title": "ES-30. Схема подключения датчиков",
+ "model": "ES-30",
+ "lang": "ru",
+ "kind": "schematic",
+ "scanned": false,
+ "has_schematic": true,
+ "pages": 1,
+ "sha256": "e8a916912f04c1ed4cc8aca3fcbdd1bae939c4842de1c51935f4d3bbb2999991",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "es30-sch-sensors#comp:X2",
+   "doc_id": "es30-sch-sensors",
+   "page": 1,
+   "bbox": [
+    231.0,
+    110.89,
+    363.0,
+    164.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "X2",
+   "text": "X2 — Клеммник цепей управления",
+   "meta": {
+    "label": "X2",
+    "pn": null,
+    "conn": "T1 → A1"
+   }
+  },
+  {
+   "fact_id": "es30-sch-sensors#comp:A1",
+   "doc_id": "es30-sch-sensors",
+   "page": 1,
+   "bbox": [
+    231.0,
+    240.89,
+    363.0,
+    294.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "A1",
+   "text": "A1 — Контроллер безопасности",
+   "meta": {
+    "label": "A1",
+    "pn": "ES-5175",
+    "conn": "X2:1-2 (24 В)"
+   }
+  },
+  {
+   "fact_id": "es30-sch-sensors#comp:B1",
+   "doc_id": "es30-sch-sensors",
+   "page": 1,
+   "bbox": [
+    59.0,
+    150.89,
+    191.0,
+    204.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "B1",
+   "text": "B1 — Датчик скорости поручня",
+   "meta": {
+    "label": "B1",
+    "pn": "ES-4006",
+    "conn": "A1:IN1"
+   }
+  },
+  {
+   "fact_id": "es30-sch-sensors#comp:B2",
+   "doc_id": "es30-sch-sensors",
+   "page": 1,
+   "bbox": [
+    59.0,
+    250.89,
+    191.0,
+    304.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "B2",
+   "text": "B2 — Датчик провисания ступени",
+   "meta": {
+    "label": "B2",
+    "pn": "ES-1951",
+    "conn": "A1:IN2"
+   }
+  },
+  {
+   "fact_id": "es30-sch-sensors#comp:B3",
+   "doc_id": "es30-sch-sensors",
+   "page": 1,
+   "bbox": [
+    59.0,
+    350.89,
+    191.0,
+    404.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "B3",
+   "text": "B3 — Датчик гребёнки",
+   "meta": {
+    "label": "B3",
+    "pn": "ES-7696",
+    "conn": "A1:IN3"
+   }
+  },
+  {
+   "fact_id": "es30-sch-sensors#comp:HL1",
+   "doc_id": "es30-sch-sensors",
+   "page": 1,
+   "bbox": [
+    404.0,
+    240.89,
+    536.0,
+    294.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "HL1",
+   "text": "HL1 — Сигнальная лампа «Авария»",
+   "meta": {
+    "label": "HL1",
+    "pn": null,
+    "conn": "A1:OUT1"
+   }
+  },
+  {
+   "fact_id": "es30-sch-sensors#legend:A1",
+   "doc_id": "es30-sch-sensors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    566.94,
+    546.28,
+    584.99
+   ],
+   "kind": "legend_row",
+   "anchor": "A1",
+   "text": "A1 | Контроллер безопасности | X2:1-2 (24 В) | ES-5175",
+   "meta": {
+    "label": "A1",
+    "pn": "ES-5175"
+   }
+  },
+  {
+   "fact_id": "es30-sch-sensors#legend:B1",
+   "doc_id": "es30-sch-sensors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    582.99,
+    546.28,
+    601.04
+   ],
+   "kind": "legend_row",
+   "anchor": "B1",
+   "text": "B1 | Датчик скорости поручня | A1:IN1 | ES-4006",
+   "meta": {
+    "label": "B1",
+    "pn": "ES-4006"
+   }
+  },
+  {
+   "fact_id": "es30-sch-sensors#legend:B2",
+   "doc_id": "es30-sch-sensors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    599.04,
+    546.28,
+    617.09
+   ],
+   "kind": "legend_row",
+   "anchor": "B2",
+   "text": "B2 | Датчик провисания ступени | A1:IN2 | ES-1951",
+   "meta": {
+    "label": "B2",
+    "pn": "ES-1951"
+   }
+  },
+  {
+   "fact_id": "es30-sch-sensors#legend:B3",
+   "doc_id": "es30-sch-sensors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    615.09,
+    546.28,
+    633.14
+   ],
+   "kind": "legend_row",
+   "anchor": "B3",
+   "text": "B3 | Датчик гребёнки | A1:IN3 | ES-7696",
+   "meta": {
+    "label": "B3",
+    "pn": "ES-7696"
+   }
+  },
+  {
+   "fact_id": "es30-sch-sensors#legend:HL1",
+   "doc_id": "es30-sch-sensors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    631.14,
+    546.28,
+    649.19
+   ],
+   "kind": "legend_row",
+   "anchor": "HL1",
+   "text": "HL1 | Сигнальная лампа «Авария» | A1:OUT1 | —",
+   "meta": {
+    "label": "HL1",
+    "pn": null
+   }
+  },
+  {
+   "fact_id": "es30-sch-sensors#legend:X2",
+   "doc_id": "es30-sch-sensors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    647.19,
+    546.28,
+    665.24
+   ],
+   "kind": "legend_row",
+   "anchor": "X2",
+   "text": "X2 | Клеммник цепей управления | T1 → A1 | —",
+   "meta": {
+    "label": "X2",
+    "pn": null
+   }
+  }
+ ]
+}

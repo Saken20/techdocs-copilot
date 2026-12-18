@@ -1,0 +1,237 @@
+{
+ "doc_id": "lf1000-sch-sensors",
+ "file": "lf1000-sch-sensors.pdf",
+ "title": "LF-1000. Схема подключения датчиков",
+ "model": "LF-1000",
+ "lang": "ru",
+ "kind": "schematic",
+ "scanned": false,
+ "has_schematic": true,
+ "pages": 1,
+ "sha256": "56e8f25c108abe20c0741dd8cd9ee97382a253ced3353a48383c57bddc262bb1",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "lf1000-sch-sensors#comp:X2",
+   "doc_id": "lf1000-sch-sensors",
+   "page": 1,
+   "bbox": [
+    231.0,
+    110.89,
+    363.0,
+    164.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "X2",
+   "text": "X2 — Клеммник цепей управления",
+   "meta": {
+    "label": "X2",
+    "pn": null,
+    "conn": "T1 → A1"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-sensors#comp:A1",
+   "doc_id": "lf1000-sch-sensors",
+   "page": 1,
+   "bbox": [
+    231.0,
+    240.89,
+    363.0,
+    294.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "A1",
+   "text": "A1 — Плата управления",
+   "meta": {
+    "label": "A1",
+    "pn": "LF-3879",
+    "conn": "X2:1-2 (24 В)"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-sensors#comp:B1",
+   "doc_id": "lf1000-sch-sensors",
+   "page": 1,
+   "bbox": [
+    59.0,
+    150.89,
+    191.0,
+    204.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "B1",
+   "text": "B1 — Датчик закрытия дверей",
+   "meta": {
+    "label": "B1",
+    "pn": "LF-8317",
+    "conn": "A1:IN1"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-sensors#comp:B2",
+   "doc_id": "lf1000-sch-sensors",
+   "page": 1,
+   "bbox": [
+    59.0,
+    250.89,
+    191.0,
+    304.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "B2",
+   "text": "B2 — Энкодер двигателя",
+   "meta": {
+    "label": "B2",
+    "pn": "LF-3083",
+    "conn": "A1:IN2"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-sensors#comp:B3",
+   "doc_id": "lf1000-sch-sensors",
+   "page": 1,
+   "bbox": [
+    59.0,
+    350.89,
+    191.0,
+    404.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "B3",
+   "text": "B3 — Выключатель ловителей",
+   "meta": {
+    "label": "B3",
+    "pn": "LF-7077",
+    "conn": "A1:IN3"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-sensors#comp:HL1",
+   "doc_id": "lf1000-sch-sensors",
+   "page": 1,
+   "bbox": [
+    404.0,
+    240.89,
+    536.0,
+    294.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "HL1",
+   "text": "HL1 — Сигнальная лампа «Авария»",
+   "meta": {
+    "label": "HL1",
+    "pn": null,
+    "conn": "A1:OUT1"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-sensors#legend:A1",
+   "doc_id": "lf1000-sch-sensors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    566.94,
+    546.28,
+    584.99
+   ],
+   "kind": "legend_row",
+   "anchor": "A1",
+   "text": "A1 | Плата управления | X2:1-2 (24 В) | LF-3879",
+   "meta": {
+    "label": "A1",
+    "pn": "LF-3879"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-sensors#legend:B1",
+   "doc_id": "lf1000-sch-sensors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    582.99,
+    546.28,
+    601.04
+   ],
+   "kind": "legend_row",
+   "anchor": "B1",
+   "text": "B1 | Датчик закрытия дверей | A1:IN1 | LF-8317",
+   "meta": {
+    "label": "B1",
+    "pn": "LF-8317"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-sensors#legend:B2",
+   "doc_id": "lf1000-sch-sensors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    599.04,
+    546.28,
+    617.09
+   ],
+   "kind": "legend_row",
+   "anchor": "B2",
+   "text": "B2 | Энкодер двигателя | A1:IN2 | LF-3083",
+   "meta": {
+    "label": "B2",
+    "pn": "LF-3083"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-sensors#legend:B3",
+   "doc_id": "lf1000-sch-sensors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    615.09,
+    546.28,
+    633.14
+   ],
+   "kind": "legend_row",
+   "anchor": "B3",
+   "text": "B3 | Выключатель ловителей | A1:IN3 | LF-7077",
+   "meta": {
+    "label": "B3",
+    "pn": "LF-7077"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-sensors#legend:HL1",
+   "doc_id": "lf1000-sch-sensors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    631.14,
+    546.28,
+    649.19
+   ],
+   "kind": "legend_row",
+   "anchor": "HL1",
+   "text": "HL1 | Сигнальная лампа «Авария» | A1:OUT1 | —",
+   "meta": {
+    "label": "HL1",
+    "pn": null
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-sensors#legend:X2",
+   "doc_id": "lf1000-sch-sensors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    647.19,
+    546.28,
+    665.24
+   ],
+   "kind": "legend_row",
+   "anchor": "X2",
+   "text": "X2 | Клеммник цепей управления | T1 → A1 | —",
+   "meta": {
+    "label": "X2",
+    "pn": null
+   }
+  }
+ ]
+}

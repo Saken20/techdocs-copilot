@@ -1,0 +1,159 @@
+{
+ "doc_id": "lf1000-sch-assembly",
+ "file": "lf1000-sch-assembly.pdf",
+ "title": "LF-1000. Сборочная схема узла «Привод дверей»",
+ "model": "LF-1000",
+ "lang": "ru",
+ "kind": "schematic",
+ "scanned": false,
+ "has_schematic": true,
+ "pages": 1,
+ "sha256": "4e0dffc04806a6a8eb8ac9cba3d23f288c70fa0007c9d739e2abb185b72517c0",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "lf1000-sch-assembly#pos:1",
+   "doc_id": "lf1000-sch-assembly",
+   "page": 1,
+   "bbox": [
+    79.0,
+    140.89,
+    321.0,
+    322.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "1",
+   "text": "поз. 1 — Двигатель привода дверей",
+   "meta": {
+    "label": "поз. 1",
+    "pn": "LF-7312"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-assembly#pos:2",
+   "doc_id": "lf1000-sch-assembly",
+   "page": 1,
+   "bbox": [
+    364.0,
+    130.89,
+    511.0,
+    297.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "2",
+   "text": "поз. 2 — Зубчатый ремень дверей",
+   "meta": {
+    "label": "поз. 2",
+    "pn": "LF-5569"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-assembly#pos:3",
+   "doc_id": "lf1000-sch-assembly",
+   "page": 1,
+   "bbox": [
+    299.0,
+    370.89,
+    511.0,
+    452.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "3",
+   "text": "поз. 3 — Датчик закрытия дверей",
+   "meta": {
+    "label": "поз. 3",
+    "pn": "LF-8317"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-assembly#pos:4",
+   "doc_id": "lf1000-sch-assembly",
+   "page": 1,
+   "bbox": [
+    69.0,
+    370.89,
+    171.0,
+    472.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "4",
+   "text": "поз. 4 — Крепёжный комплект",
+   "meta": {
+    "label": "поз. 4",
+    "pn": "LF-KIT-A1"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-assembly#legend:pos1",
+   "doc_id": "lf1000-sch-assembly",
+   "page": 1,
+   "bbox": [
+    49.0,
+    566.94,
+    546.28,
+    584.99
+   ],
+   "kind": "legend_row",
+   "anchor": "1",
+   "text": "1 | Двигатель привода дверей | LF-7312 | 1",
+   "meta": {
+    "label": "поз. 1",
+    "pn": "LF-7312"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-assembly#legend:pos2",
+   "doc_id": "lf1000-sch-assembly",
+   "page": 1,
+   "bbox": [
+    49.0,
+    582.99,
+    546.28,
+    601.04
+   ],
+   "kind": "legend_row",
+   "anchor": "2",
+   "text": "2 | Зубчатый ремень дверей | LF-5569 | 1",
+   "meta": {
+    "label": "поз. 2",
+    "pn": "LF-5569"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-assembly#legend:pos3",
+   "doc_id": "lf1000-sch-assembly",
+   "page": 1,
+   "bbox": [
+    49.0,
+    599.04,
+    546.28,
+    617.09
+   ],
+   "kind": "legend_row",
+   "anchor": "3",
+   "text": "3 | Датчик закрытия дверей | LF-8317 | 4",
+   "meta": {
+    "label": "поз. 3",
+    "pn": "LF-8317"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-assembly#legend:pos4",
+   "doc_id": "lf1000-sch-assembly",
+   "page": 1,
+   "bbox": [
+    49.0,
+    615.09,
+    546.28,
+    633.14
+   ],
+   "kind": "legend_row",
+   "anchor": "4",
+   "text": "4 | Крепёжный комплект | LF-KIT-A1 | 1",
+   "meta": {
+    "label": "поз. 4",
+    "pn": "LF-KIT-A1"
+   }
+  }
+ ]
+}

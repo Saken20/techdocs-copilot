@@ -1,0 +1,348 @@
+{
+ "doc_id": "lf1000-sch-electrical",
+ "file": "lf1000-sch-electrical.pdf",
+ "title": "LF-1000. Схема электрическая принципиальная",
+ "model": "LF-1000",
+ "lang": "ru",
+ "kind": "schematic",
+ "scanned": false,
+ "has_schematic": true,
+ "pages": 1,
+ "sha256": "1e72c04b5bcf035aec22769301364c202826a372d7adb4496c0b02e4f6e5bcaf",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "lf1000-sch-electrical#comp:QF1",
+   "doc_id": "lf1000-sch-electrical",
+   "page": 1,
+   "bbox": [
+    69.0,
+    120.89,
+    201.0,
+    174.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "QF1",
+   "text": "QF1 — Вводной автоматический выключатель",
+   "meta": {
+    "label": "QF1",
+    "pn": null,
+    "conn": "Сеть 380 В → KM1"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-electrical#comp:F1",
+   "doc_id": "lf1000-sch-electrical",
+   "page": 1,
+   "bbox": [
+    231.0,
+    120.89,
+    363.0,
+    174.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "F1",
+   "text": "F1 — Предохранитель цепи управления",
+   "meta": {
+    "label": "F1",
+    "pn": null,
+    "conn": "QF1 → T1"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-electrical#comp:T1",
+   "doc_id": "lf1000-sch-electrical",
+   "page": 1,
+   "bbox": [
+    394.0,
+    120.89,
+    526.0,
+    174.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "T1",
+   "text": "T1 — Трансформатор 380/24 В",
+   "meta": {
+    "label": "T1",
+    "pn": null,
+    "conn": "F1 → A1:PWR"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-electrical#comp:KM1",
+   "doc_id": "lf1000-sch-electrical",
+   "page": 1,
+   "bbox": [
+    69.0,
+    240.89,
+    201.0,
+    294.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "KM1",
+   "text": "KM1 — Контактор двигателя",
+   "meta": {
+    "label": "KM1",
+    "pn": null,
+    "conn": "QF1 → M1"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-electrical#comp:X1",
+   "doc_id": "lf1000-sch-electrical",
+   "page": 1,
+   "bbox": [
+    231.0,
+    240.89,
+    363.0,
+    294.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "X1",
+   "text": "X1 — Клеммник силовой",
+   "meta": {
+    "label": "X1",
+    "pn": null,
+    "conn": "M1, A1"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-electrical#comp:A1",
+   "doc_id": "lf1000-sch-electrical",
+   "page": 1,
+   "bbox": [
+    394.0,
+    240.89,
+    526.0,
+    294.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "A1",
+   "text": "A1 — Плата управления",
+   "meta": {
+    "label": "A1",
+    "pn": "LF-3879",
+    "conn": "T1 → X1:4"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-electrical#comp:M1",
+   "doc_id": "lf1000-sch-electrical",
+   "page": 1,
+   "bbox": [
+    69.0,
+    360.89,
+    201.0,
+    414.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "M1",
+   "text": "M1 — Электродвигатель лебёдки",
+   "meta": {
+    "label": "M1",
+    "pn": "LF-5179",
+    "conn": "KM1 → X1:1-3"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-electrical#comp:B1",
+   "doc_id": "lf1000-sch-electrical",
+   "page": 1,
+   "bbox": [
+    231.0,
+    360.89,
+    363.0,
+    414.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "B1",
+   "text": "B1 — Датчик закрытия дверей",
+   "meta": {
+    "label": "B1",
+    "pn": "LF-8317",
+    "conn": "X1:7 → A1:IN1"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-electrical#comp:B2",
+   "doc_id": "lf1000-sch-electrical",
+   "page": 1,
+   "bbox": [
+    394.0,
+    360.89,
+    526.0,
+    414.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "B2",
+   "text": "B2 — Энкодер двигателя",
+   "meta": {
+    "label": "B2",
+    "pn": "LF-3083",
+    "conn": "X1:8 → A1:IN2"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-electrical#legend:QF1",
+   "doc_id": "lf1000-sch-electrical",
+   "page": 1,
+   "bbox": [
+    49.0,
+    566.94,
+    546.28,
+    584.99
+   ],
+   "kind": "legend_row",
+   "anchor": "QF1",
+   "text": "QF1 | Вводной автоматический выключатель | Сеть 380 В → KM1 | —",
+   "meta": {
+    "label": "QF1",
+    "pn": null
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-electrical#legend:F1",
+   "doc_id": "lf1000-sch-electrical",
+   "page": 1,
+   "bbox": [
+    49.0,
+    582.99,
+    546.28,
+    601.04
+   ],
+   "kind": "legend_row",
+   "anchor": "F1",
+   "text": "F1 | Предохранитель цепи управления | QF1 → T1 | —",
+   "meta": {
+    "label": "F1",
+    "pn": null
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-electrical#legend:T1",
+   "doc_id": "lf1000-sch-electrical",
+   "page": 1,
+   "bbox": [
+    49.0,
+    599.04,
+    546.28,
+    617.09
+   ],
+   "kind": "legend_row",
+   "anchor": "T1",
+   "text": "T1 | Трансформатор 380/24 В | F1 → A1:PWR | —",
+   "meta": {
+    "label": "T1",
+    "pn": null
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-electrical#legend:KM1",
+   "doc_id": "lf1000-sch-electrical",
+   "page": 1,
+   "bbox": [
+    49.0,
+    615.09,
+    546.28,
+    633.14
+   ],
+   "kind": "legend_row",
+   "anchor": "KM1",
+   "text": "KM1 | Контактор двигателя | QF1 → M1 | —",
+   "meta": {
+    "label": "KM1",
+    "pn": null
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-electrical#legend:M1",
+   "doc_id": "lf1000-sch-electrical",
+   "page": 1,
+   "bbox": [
+    49.0,
+    631.14,
+    546.28,
+    649.19
+   ],
+   "kind": "legend_row",
+   "anchor": "M1",
+   "text": "M1 | Электродвигатель лебёдки | KM1 → X1:1-3 | LF-5179",
+   "meta": {
+    "label": "M1",
+    "pn": "LF-5179"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-electrical#legend:A1",
+   "doc_id": "lf1000-sch-electrical",
+   "page": 1,
+   "bbox": [
+    49.0,
+    647.19,
+    546.28,
+    665.24
+   ],
+   "kind": "legend_row",
+   "anchor": "A1",
+   "text": "A1 | Плата управления | T1 → X1:4 | LF-3879",
+   "meta": {
+    "label": "A1",
+    "pn": "LF-3879"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-electrical#legend:X1",
+   "doc_id": "lf1000-sch-electrical",
+   "page": 1,
+   "bbox": [
+    49.0,
+    663.24,
+    546.28,
+    681.29
+   ],
+   "kind": "legend_row",
+   "anchor": "X1",
+   "text": "X1 | Клеммник силовой | M1, A1 | —",
+   "meta": {
+    "label": "X1",
+    "pn": null
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-electrical#legend:B1",
+   "doc_id": "lf1000-sch-electrical",
+   "page": 1,
+   "bbox": [
+    49.0,
+    679.29,
+    546.28,
+    697.34
+   ],
+   "kind": "legend_row",
+   "anchor": "B1",
+   "text": "B1 | Датчик закрытия дверей | X1:7 → A1:IN1 | LF-8317",
+   "meta": {
+    "label": "B1",
+    "pn": "LF-8317"
+   }
+  },
+  {
+   "fact_id": "lf1000-sch-electrical#legend:B2",
+   "doc_id": "lf1000-sch-electrical",
+   "page": 1,
+   "bbox": [
+    49.0,
+    695.34,
+    546.28,
+    713.39
+   ],
+   "kind": "legend_row",
+   "anchor": "B2",
+   "text": "B2 | Энкодер двигателя | X1:8 → A1:IN2 | LF-3083",
+   "meta": {
+    "label": "B2",
+    "pn": "LF-3083"
+   }
+  }
+ ]
+}

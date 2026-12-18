@@ -1,0 +1,75 @@
+{
+ "doc_id": "lf1000-bulletin",
+ "file": "lf1000-bulletin.pdf",
+ "title": "Сервисный бюллетень SB-LF-39",
+ "model": "LF-1000",
+ "lang": "ru",
+ "kind": "bulletin",
+ "scanned": true,
+ "has_schematic": false,
+ "pages": 1,
+ "sha256": "cbb04faab5cfc26024b80247493e7383295eaa40142f21b0acb6b003a32b3576",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "lf1000-bulletin#sb:scope",
+   "doc_id": "lf1000-bulletin",
+   "page": 1,
+   "bbox": [
+    49.0,
+    102.7,
+    546.28,
+    118.2
+   ],
+   "kind": "text",
+   "anchor": "LF01160",
+   "text": "Распространяется на: Лифт пассажирский LF-1000, заводские номера LF01160–LF01952.",
+   "meta": {}
+  },
+  {
+   "fact_id": "lf1000-bulletin#sb:cause",
+   "doc_id": "lf1000-bulletin",
+   "page": 1,
+   "bbox": [
+    49.0,
+    119.2,
+    546.28,
+    148.2
+   ],
+   "kind": "text",
+   "anchor": "E-59",
+   "text": "Причина: возможен отказ детали «Ограничитель скорости» (LF-1642), сопровождающийся кодом ошибки E-59.",
+   "meta": {}
+  },
+  {
+   "fact_id": "lf1000-bulletin#sb:action",
+   "doc_id": "lf1000-bulletin",
+   "page": 1,
+   "bbox": [
+    49.0,
+    149.2,
+    546.28,
+    164.7
+   ],
+   "kind": "text",
+   "anchor": "LF-1642-R2",
+   "text": "Требуемое действие: заменить деталь LF-1642 на деталь новой редакции LF-1642-R2.",
+   "meta": {}
+  },
+  {
+   "fact_id": "lf1000-bulletin#sb:deadline",
+   "doc_id": "lf1000-bulletin",
+   "page": 1,
+   "bbox": [
+    49.0,
+    165.7,
+    546.28,
+    181.2
+   ],
+   "kind": "text",
+   "anchor": "26.04.2025",
+   "text": "Срок выполнения: до 26.04.2025.",
+   "meta": {}
+  }
+ ]
+}

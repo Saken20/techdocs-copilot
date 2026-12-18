@@ -1,0 +1,198 @@
+{
+ "doc_id": "lf1000-errors",
+ "file": "lf1000-errors.pdf",
+ "title": "LF-1000. Коды ошибок",
+ "model": "LF-1000",
+ "lang": "ru",
+ "kind": "errors",
+ "scanned": false,
+ "has_schematic": false,
+ "pages": 2,
+ "sha256": "a7244648d8ad8e6324f931af5d7028afa639db4b200a73ac310960801f9d42e9",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "lf1000-errors#code:E-20",
+   "doc_id": "lf1000-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    132.25,
+    546.28,
+    161.35
+   ],
+   "kind": "table_row",
+   "anchor": "E-20",
+   "text": "E-20 | Превышено время срабатывания: датчик закрытия дверей | LF-A1 Привод дверей | Датчик закрытия дверей, LF-8317 | P-LF-01",
+   "meta": {
+    "model": "LF-1000",
+    "code": "E-20",
+    "part": "LF-8317",
+    "assembly": "LF-A1",
+    "procedure": "P-LF-01"
+   }
+  },
+  {
+   "fact_id": "lf1000-errors#code:E-26",
+   "doc_id": "lf1000-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    159.35,
+    546.28,
+    188.45
+   ],
+   "kind": "table_row",
+   "anchor": "E-26",
+   "text": "E-26 | Перегрев: зубчатый ремень дверей | LF-A1 Привод дверей | Зубчатый ремень дверей, LF-5569 | P-LF-01",
+   "meta": {
+    "model": "LF-1000",
+    "code": "E-26",
+    "part": "LF-5569",
+    "assembly": "LF-A1",
+    "procedure": "P-LF-01"
+   }
+  },
+  {
+   "fact_id": "lf1000-errors#code:E-32",
+   "doc_id": "lf1000-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    186.45,
+    546.28,
+    215.55
+   ],
+   "kind": "table_row",
+   "anchor": "E-32",
+   "text": "E-32 | Нет сигнала: электродвигатель лебёдки | LF-A2 Лебёдка | Электродвигатель лебёдки, LF-5179 | P-LF-02",
+   "meta": {
+    "model": "LF-1000",
+    "code": "E-32",
+    "part": "LF-5179",
+    "assembly": "LF-A2",
+    "procedure": "P-LF-02"
+   }
+  },
+  {
+   "fact_id": "lf1000-errors#code:E-48",
+   "doc_id": "lf1000-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    213.55,
+    546.28,
+    242.65
+   ],
+   "kind": "table_row",
+   "anchor": "E-48",
+   "text": "E-48 | Износ выше допустимого: электромагнитный тормоз | LF-A2 Лебёдка | Электромагнитный тормоз, LF-7773 | P-LF-02",
+   "meta": {
+    "model": "LF-1000",
+    "code": "E-48",
+    "part": "LF-7773",
+    "assembly": "LF-A2",
+    "procedure": "P-LF-02"
+   }
+  },
+  {
+   "fact_id": "lf1000-errors#code:E-51",
+   "doc_id": "lf1000-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    240.65,
+    546.28,
+    269.75
+   ],
+   "kind": "table_row",
+   "anchor": "E-51",
+   "text": "E-51 | Заклинивание: плата управления | LF-A3 Станция управления | Плата управления, LF-3879 | P-LF-03",
+   "meta": {
+    "model": "LF-1000",
+    "code": "E-51",
+    "part": "LF-3879",
+    "assembly": "LF-A3",
+    "procedure": "P-LF-03"
+   }
+  },
+  {
+   "fact_id": "lf1000-errors#code:E-52",
+   "doc_id": "lf1000-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    267.75,
+    546.28,
+    296.85
+   ],
+   "kind": "table_row",
+   "anchor": "E-52",
+   "text": "E-52 | Превышение тока: блок питания 24 В | LF-A3 Станция управления | Блок питания 24 В, LF-4423 | P-LF-03",
+   "meta": {
+    "model": "LF-1000",
+    "code": "E-52",
+    "part": "LF-4423",
+    "assembly": "LF-A3",
+    "procedure": "P-LF-03"
+   }
+  },
+  {
+   "fact_id": "lf1000-errors#code:E-55",
+   "doc_id": "lf1000-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    294.85,
+    546.28,
+    323.95
+   ],
+   "kind": "table_row",
+   "anchor": "E-55",
+   "text": "E-55 | Пониженное напряжение: выключатель ловителей | LF-A4 Ловители | Выключатель ловителей, LF-7077 | P-LF-04",
+   "meta": {
+    "model": "LF-1000",
+    "code": "E-55",
+    "part": "LF-7077",
+    "assembly": "LF-A4",
+    "procedure": "P-LF-04"
+   }
+  },
+  {
+   "fact_id": "lf1000-errors#code:E-59",
+   "doc_id": "lf1000-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    321.95,
+    546.28,
+    351.05
+   ],
+   "kind": "table_row",
+   "anchor": "E-59",
+   "text": "E-59 | Ошибка калибровки: ограничитель скорости | LF-A4 Ловители | Ограничитель скорости, LF-1642 | P-LF-04",
+   "meta": {
+    "model": "LF-1000",
+    "code": "E-59",
+    "part": "LF-1642",
+    "assembly": "LF-A4",
+    "procedure": "P-LF-04"
+   }
+  },
+  {
+   "fact_id": "lf1000-errors#text:reset",
+   "doc_id": "lf1000-errors",
+   "page": 2,
+   "bbox": [
+    49.0,
+    79.4,
+    546.28,
+    121.9
+   ],
+   "kind": "text",
+   "anchor": "Сброс",
+   "text": "После устранения неисправности сбросьте код ошибки в сервисном меню контроллера (пункт «Журнал» → «Сброс»). Если код повторяется более трёх раз в течение суток, оборудование выводится из эксплуатации до выяснения причины.",
+   "meta": {}
+  }
+ ]
+}

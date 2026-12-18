@@ -1,0 +1,1 @@
+pdfjs-dist 4.10.38 (Apache-2.0), htmx.org 2.0.4 (0BSD); copied from the npm packages.

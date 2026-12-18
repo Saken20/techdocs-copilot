@@ -1,0 +1,243 @@
+{
+ "doc_id": "kl500-parts",
+ "file": "kl500-parts.pdf",
+ "title": "KL-500. Каталог запасных частей",
+ "model": "KL-500",
+ "lang": "ru",
+ "kind": "parts",
+ "scanned": false,
+ "has_schematic": false,
+ "pages": 1,
+ "sha256": "00a86bdcfbfea84a58b4d8bae735e439df4ffeab9765c6296d316379e7509536",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "kl500-parts#part:KL-1646",
+   "doc_id": "kl500-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    132.25,
+    546.28,
+    150.3
+   ],
+   "kind": "table_row",
+   "anchor": "KL-1646",
+   "text": "KL-1646 | Мотор-редуктор | KL-A1 Приводная станция | 4 | 36",
+   "meta": {
+    "model": "KL-500",
+    "part": "KL-1646",
+    "assembly": "KL-A1"
+   }
+  },
+  {
+   "fact_id": "kl500-parts#part:KL-6577",
+   "doc_id": "kl500-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    148.3,
+    546.28,
+    166.35
+   ],
+   "kind": "table_row",
+   "anchor": "KL-6577",
+   "text": "KL-6577 | Приводной барабан | KL-A1 Приводная станция | 1 | 36",
+   "meta": {
+    "model": "KL-500",
+    "part": "KL-6577",
+    "assembly": "KL-A1"
+   }
+  },
+  {
+   "fact_id": "kl500-parts#part:KL-7378",
+   "doc_id": "kl500-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    164.35,
+    546.28,
+    182.4
+   ],
+   "kind": "table_row",
+   "anchor": "KL-7378",
+   "text": "KL-7378 | Муфта | KL-A1 Приводная станция | 4 | 12",
+   "meta": {
+    "model": "KL-500",
+    "part": "KL-7378",
+    "assembly": "KL-A1"
+   }
+  },
+  {
+   "fact_id": "kl500-parts#part:KL-8090",
+   "doc_id": "kl500-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    180.4,
+    546.28,
+    198.45
+   ],
+   "kind": "table_row",
+   "anchor": "KL-8090",
+   "text": "KL-8090 | Лента резинотканевая | KL-A2 Конвейерная лента | 1 | 36",
+   "meta": {
+    "model": "KL-500",
+    "part": "KL-8090",
+    "assembly": "KL-A2"
+   }
+  },
+  {
+   "fact_id": "kl500-parts#part:KL-4765",
+   "doc_id": "kl500-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    196.45,
+    546.28,
+    214.5
+   ],
+   "kind": "table_row",
+   "anchor": "KL-4765",
+   "text": "KL-4765 | Роликоопора | KL-A2 Конвейерная лента | 1 | 12",
+   "meta": {
+    "model": "KL-500",
+    "part": "KL-4765",
+    "assembly": "KL-A2"
+   }
+  },
+  {
+   "fact_id": "kl500-parts#part:KL-2841",
+   "doc_id": "kl500-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    212.5,
+    546.28,
+    230.55
+   ],
+   "kind": "table_row",
+   "anchor": "KL-2841",
+   "text": "KL-2841 | Очиститель ленты | KL-A2 Конвейерная лента | 4 | 12",
+   "meta": {
+    "model": "KL-500",
+    "part": "KL-2841",
+    "assembly": "KL-A2"
+   }
+  },
+  {
+   "fact_id": "kl500-parts#part:KL-9049",
+   "doc_id": "kl500-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    228.55,
+    546.28,
+    246.6
+   ],
+   "kind": "table_row",
+   "anchor": "KL-9049",
+   "text": "KL-9049 | Натяжной винт | KL-A3 Натяжная станция | 1 | 12",
+   "meta": {
+    "model": "KL-500",
+    "part": "KL-9049",
+    "assembly": "KL-A3"
+   }
+  },
+  {
+   "fact_id": "kl500-parts#part:KL-5582",
+   "doc_id": "kl500-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    244.6,
+    546.28,
+    262.65
+   ],
+   "kind": "table_row",
+   "anchor": "KL-5582",
+   "text": "KL-5582 | Хвостовой барабан | KL-A3 Натяжная станция | 4 | 36",
+   "meta": {
+    "model": "KL-500",
+    "part": "KL-5582",
+    "assembly": "KL-A3"
+   }
+  },
+  {
+   "fact_id": "kl500-parts#part:KL-7994",
+   "doc_id": "kl500-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    260.65,
+    546.28,
+    278.7
+   ],
+   "kind": "table_row",
+   "anchor": "KL-7994",
+   "text": "KL-7994 | Датчик схода ленты | KL-A3 Натяжная станция | 1 | 24",
+   "meta": {
+    "model": "KL-500",
+    "part": "KL-7994",
+    "assembly": "KL-A3"
+   }
+  },
+  {
+   "fact_id": "kl500-parts#part:KL-5540",
+   "doc_id": "kl500-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    276.7,
+    546.28,
+    294.75
+   ],
+   "kind": "table_row",
+   "anchor": "KL-5540",
+   "text": "KL-5540 | Частотный преобразователь | KL-A4 Система управления | 1 | 24",
+   "meta": {
+    "model": "KL-500",
+    "part": "KL-5540",
+    "assembly": "KL-A4"
+   }
+  },
+  {
+   "fact_id": "kl500-parts#part:KL-9026",
+   "doc_id": "kl500-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    292.75,
+    546.28,
+    310.8
+   ],
+   "kind": "table_row",
+   "anchor": "KL-9026",
+   "text": "KL-9026 | Тросовый выключатель | KL-A4 Система управления | 1 | 6",
+   "meta": {
+    "model": "KL-500",
+    "part": "KL-9026",
+    "assembly": "KL-A4"
+   }
+  },
+  {
+   "fact_id": "kl500-parts#part:KL-3435",
+   "doc_id": "kl500-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    308.8,
+    546.28,
+    326.85
+   ],
+   "kind": "table_row",
+   "anchor": "KL-3435",
+   "text": "KL-3435 | Датчик скорости ленты | KL-A4 Система управления | 2 | 12",
+   "meta": {
+    "model": "KL-500",
+    "part": "KL-3435",
+    "assembly": "KL-A4"
+   }
+  }
+ ]
+}

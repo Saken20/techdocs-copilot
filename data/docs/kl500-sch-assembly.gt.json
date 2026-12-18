@@ -1,0 +1,159 @@
+{
+ "doc_id": "kl500-sch-assembly",
+ "file": "kl500-sch-assembly.pdf",
+ "title": "KL-500. Сборочная схема узла «Приводная станция»",
+ "model": "KL-500",
+ "lang": "ru",
+ "kind": "schematic",
+ "scanned": false,
+ "has_schematic": true,
+ "pages": 1,
+ "sha256": "fc1bdac33af014d54030d5ff391390fa8dcd82a826770e286623720239e650c5",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "kl500-sch-assembly#pos:1",
+   "doc_id": "kl500-sch-assembly",
+   "page": 1,
+   "bbox": [
+    79.0,
+    140.89,
+    321.0,
+    322.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "1",
+   "text": "поз. 1 — Мотор-редуктор",
+   "meta": {
+    "label": "поз. 1",
+    "pn": "KL-1646"
+   }
+  },
+  {
+   "fact_id": "kl500-sch-assembly#pos:2",
+   "doc_id": "kl500-sch-assembly",
+   "page": 1,
+   "bbox": [
+    364.0,
+    130.89,
+    511.0,
+    297.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "2",
+   "text": "поз. 2 — Приводной барабан",
+   "meta": {
+    "label": "поз. 2",
+    "pn": "KL-6577"
+   }
+  },
+  {
+   "fact_id": "kl500-sch-assembly#pos:3",
+   "doc_id": "kl500-sch-assembly",
+   "page": 1,
+   "bbox": [
+    299.0,
+    370.89,
+    511.0,
+    452.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "3",
+   "text": "поз. 3 — Муфта",
+   "meta": {
+    "label": "поз. 3",
+    "pn": "KL-7378"
+   }
+  },
+  {
+   "fact_id": "kl500-sch-assembly#pos:4",
+   "doc_id": "kl500-sch-assembly",
+   "page": 1,
+   "bbox": [
+    69.0,
+    370.89,
+    171.0,
+    472.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "4",
+   "text": "поз. 4 — Крепёжный комплект",
+   "meta": {
+    "label": "поз. 4",
+    "pn": "KL-KIT-A1"
+   }
+  },
+  {
+   "fact_id": "kl500-sch-assembly#legend:pos1",
+   "doc_id": "kl500-sch-assembly",
+   "page": 1,
+   "bbox": [
+    49.0,
+    566.94,
+    546.28,
+    584.99
+   ],
+   "kind": "legend_row",
+   "anchor": "1",
+   "text": "1 | Мотор-редуктор | KL-1646 | 4",
+   "meta": {
+    "label": "поз. 1",
+    "pn": "KL-1646"
+   }
+  },
+  {
+   "fact_id": "kl500-sch-assembly#legend:pos2",
+   "doc_id": "kl500-sch-assembly",
+   "page": 1,
+   "bbox": [
+    49.0,
+    582.99,
+    546.28,
+    601.04
+   ],
+   "kind": "legend_row",
+   "anchor": "2",
+   "text": "2 | Приводной барабан | KL-6577 | 1",
+   "meta": {
+    "label": "поз. 2",
+    "pn": "KL-6577"
+   }
+  },
+  {
+   "fact_id": "kl500-sch-assembly#legend:pos3",
+   "doc_id": "kl500-sch-assembly",
+   "page": 1,
+   "bbox": [
+    49.0,
+    599.04,
+    546.28,
+    617.09
+   ],
+   "kind": "legend_row",
+   "anchor": "3",
+   "text": "3 | Муфта | KL-7378 | 4",
+   "meta": {
+    "label": "поз. 3",
+    "pn": "KL-7378"
+   }
+  },
+  {
+   "fact_id": "kl500-sch-assembly#legend:pos4",
+   "doc_id": "kl500-sch-assembly",
+   "page": 1,
+   "bbox": [
+    49.0,
+    615.09,
+    546.28,
+    633.14
+   ],
+   "kind": "legend_row",
+   "anchor": "4",
+   "text": "4 | Крепёжный комплект | KL-KIT-A1 | 1",
+   "meta": {
+    "label": "поз. 4",
+    "pn": "KL-KIT-A1"
+   }
+  }
+ ]
+}

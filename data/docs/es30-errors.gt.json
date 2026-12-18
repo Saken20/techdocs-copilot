@@ -1,0 +1,198 @@
+{
+ "doc_id": "es30-errors",
+ "file": "es30-errors.pdf",
+ "title": "ES-30. Коды ошибок",
+ "model": "ES-30",
+ "lang": "ru",
+ "kind": "errors",
+ "scanned": false,
+ "has_schematic": false,
+ "pages": 2,
+ "sha256": "812f62cc78688a26f458c192791cd305ec9c2dbcbf3ce5460e136e0f85324d66",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "es30-errors#code:E-17",
+   "doc_id": "es30-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    132.25,
+    546.28,
+    150.3
+   ],
+   "kind": "table_row",
+   "anchor": "E-17",
+   "text": "E-17 | Ошибка калибровки: редуктор | ES-A1 Главный привод | Редуктор, ES-7583 | P-ES-01",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-17",
+    "part": "ES-7583",
+    "assembly": "ES-A1",
+    "procedure": "P-ES-01"
+   }
+  },
+  {
+   "fact_id": "es30-errors#code:E-23",
+   "doc_id": "es30-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    148.3,
+    546.28,
+    166.35
+   ],
+   "kind": "table_row",
+   "anchor": "E-23",
+   "text": "E-23 | Перегрев: приводная цепь | ES-A1 Главный привод | Приводная цепь, ES-1119 | P-ES-01",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-23",
+    "part": "ES-1119",
+    "assembly": "ES-A1",
+    "procedure": "P-ES-01"
+   }
+  },
+  {
+   "fact_id": "es30-errors#code:E-24",
+   "doc_id": "es30-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    164.35,
+    546.28,
+    193.45
+   ],
+   "kind": "table_row",
+   "anchor": "E-24",
+   "text": "E-24 | Превышение тока: фрикционное колесо | ES-A2 Поручень | Фрикционное колесо, ES-4361 | P-ES-02",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-24",
+    "part": "ES-4361",
+    "assembly": "ES-A2",
+    "procedure": "P-ES-02"
+   }
+  },
+  {
+   "fact_id": "es30-errors#code:E-28",
+   "doc_id": "es30-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    191.45,
+    546.28,
+    220.55
+   ],
+   "kind": "table_row",
+   "anchor": "E-28",
+   "text": "E-28 | Нет сигнала: датчик скорости поручня | ES-A2 Поручень | Датчик скорости поручня, ES-4006 | P-ES-02",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-28",
+    "part": "ES-4006",
+    "assembly": "ES-A2",
+    "procedure": "P-ES-02"
+   }
+  },
+  {
+   "fact_id": "es30-errors#code:E-38",
+   "doc_id": "es30-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    218.55,
+    546.28,
+    247.65
+   ],
+   "kind": "table_row",
+   "anchor": "E-38",
+   "text": "E-38 | Пониженное напряжение: датчик провисания ступени | ES-A3 Ступенчатое полотно | Датчик провисания ступени, ES-1951 | P-ES-03",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-38",
+    "part": "ES-1951",
+    "assembly": "ES-A3",
+    "procedure": "P-ES-03"
+   }
+  },
+  {
+   "fact_id": "es30-errors#code:E-44",
+   "doc_id": "es30-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    245.65,
+    546.28,
+    274.75
+   ],
+   "kind": "table_row",
+   "anchor": "E-44",
+   "text": "E-44 | Превышено время срабатывания: ступенчатая цепь | ES-A3 Ступенчатое полотно | Ступенчатая цепь, ES-7769 | P-ES-03",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-44",
+    "part": "ES-7769",
+    "assembly": "ES-A3",
+    "procedure": "P-ES-03"
+   }
+  },
+  {
+   "fact_id": "es30-errors#code:E-46",
+   "doc_id": "es30-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    272.75,
+    546.28,
+    301.85
+   ],
+   "kind": "table_row",
+   "anchor": "E-46",
+   "text": "E-46 | Износ выше допустимого: датчик гребёнки | ES-A4 Система безопасности | Датчик гребёнки, ES-7696 | P-ES-04",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-46",
+    "part": "ES-7696",
+    "assembly": "ES-A4",
+    "procedure": "P-ES-04"
+   }
+  },
+  {
+   "fact_id": "es30-errors#code:E-57",
+   "doc_id": "es30-errors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    299.85,
+    546.28,
+    328.95
+   ],
+   "kind": "table_row",
+   "anchor": "E-57",
+   "text": "E-57 | Заклинивание: кнопка аварийной остановки | ES-A4 Система безопасности | Кнопка аварийной остановки, ES-7445 | P-ES-04",
+   "meta": {
+    "model": "ES-30",
+    "code": "E-57",
+    "part": "ES-7445",
+    "assembly": "ES-A4",
+    "procedure": "P-ES-04"
+   }
+  },
+  {
+   "fact_id": "es30-errors#text:reset",
+   "doc_id": "es30-errors",
+   "page": 2,
+   "bbox": [
+    49.0,
+    79.4,
+    546.28,
+    121.9
+   ],
+   "kind": "text",
+   "anchor": "Сброс",
+   "text": "После устранения неисправности сбросьте код ошибки в сервисном меню контроллера (пункт «Журнал» → «Сброс»). Если код повторяется более трёх раз в течение суток, оборудование выводится из эксплуатации до выяснения причины.",
+   "meta": {}
+  }
+ ]
+}

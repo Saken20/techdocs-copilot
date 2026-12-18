@@ -1,0 +1,15 @@
+<div class="msg bot {% if not a.found %}notfound{% endif %}">
+  {% if a.checklist %}
+  <div class="checklist">
+    <b>{{ a.checklist.title }}</b>
+    <ol>{% for st in a.checklist.steps %}<li><label><input type="checkbox"> {{ st.action }}</label>{% if st.caution %}<div class="caution">⚠ {{ st.caution }}</div>{% endif %}</li>{% endfor %}</ol>
+    {% if a.checklist.tools %}<div class="muted">Инструмент: {{ a.checklist.tools|join(", ") }}</div>{% endif %}
+  </div>
+  {% else %}
+  <div class="text">{{ a.text }}</div>
+  {% endif %}
+  {% if a.citations %}
+  <div class="cites">{% for c in a.citations %}<a href="#" class="cite" data-doc="{{ c.doc_id }}" data-page="{{ c.page }}" data-bbox="{{ c.bbox|join(',') }}" title="{{ c.quote }}">[{{ loop.index }}] {{ c.doc_id }}, стр. {{ c.page }}</a>{% endfor %}</div>
+  {% endif %}
+  <div class="meta muted">{{ a.pipeline }} · {{ (a.latency_ms/1000)|round(1) }} с · {{ a.lang.value }}</div>
+</div>

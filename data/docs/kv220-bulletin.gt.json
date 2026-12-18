@@ -1,0 +1,75 @@
+{
+ "doc_id": "kv220-bulletin",
+ "file": "kv220-bulletin.pdf",
+ "title": "Сервисный бюллетень SB-KV-32",
+ "model": "KV-220",
+ "lang": "ru",
+ "kind": "bulletin",
+ "scanned": true,
+ "has_schematic": false,
+ "pages": 1,
+ "sha256": "d02b7e1857a01d38163e8fba64a7d3a3d0507b46f3b88888c9abbcb660a49dab",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "kv220-bulletin#sb:scope",
+   "doc_id": "kv220-bulletin",
+   "page": 1,
+   "bbox": [
+    49.0,
+    102.7,
+    546.28,
+    118.2
+   ],
+   "kind": "text",
+   "anchor": "KV01696",
+   "text": "Распространяется на: Компрессор винтовой KV-220, заводские номера KV01696–KV02268.",
+   "meta": {}
+  },
+  {
+   "fact_id": "kv220-bulletin#sb:cause",
+   "doc_id": "kv220-bulletin",
+   "page": 1,
+   "bbox": [
+    49.0,
+    119.2,
+    546.28,
+    148.2
+   ],
+   "kind": "text",
+   "anchor": "E-56",
+   "text": "Причина: возможен отказ детали «Датчик температуры нагнетания» (KV-2121), сопровождающийся кодом ошибки E-56.",
+   "meta": {}
+  },
+  {
+   "fact_id": "kv220-bulletin#sb:action",
+   "doc_id": "kv220-bulletin",
+   "page": 1,
+   "bbox": [
+    49.0,
+    149.2,
+    546.28,
+    164.7
+   ],
+   "kind": "text",
+   "anchor": "KV-2121-R2",
+   "text": "Требуемое действие: заменить деталь KV-2121 на деталь новой редакции KV-2121-R2.",
+   "meta": {}
+  },
+  {
+   "fact_id": "kv220-bulletin#sb:deadline",
+   "doc_id": "kv220-bulletin",
+   "page": 1,
+   "bbox": [
+    49.0,
+    165.7,
+    546.28,
+    181.2
+   ],
+   "kind": "text",
+   "anchor": "20.07.2025",
+   "text": "Срок выполнения: до 20.07.2025.",
+   "meta": {}
+  }
+ ]
+}

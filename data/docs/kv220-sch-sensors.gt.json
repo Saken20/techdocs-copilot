@@ -1,0 +1,237 @@
+{
+ "doc_id": "kv220-sch-sensors",
+ "file": "kv220-sch-sensors.pdf",
+ "title": "KV-220. Схема подключения датчиков",
+ "model": "KV-220",
+ "lang": "ru",
+ "kind": "schematic",
+ "scanned": false,
+ "has_schematic": true,
+ "pages": 1,
+ "sha256": "077014165b2ab37645cb189f26e55a50a7e6f4c3c391b8b96a324a4a7a4f40de",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "kv220-sch-sensors#comp:X2",
+   "doc_id": "kv220-sch-sensors",
+   "page": 1,
+   "bbox": [
+    231.0,
+    110.89,
+    363.0,
+    164.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "X2",
+   "text": "X2 — Клеммник цепей управления",
+   "meta": {
+    "label": "X2",
+    "pn": null,
+    "conn": "T1 → A1"
+   }
+  },
+  {
+   "fact_id": "kv220-sch-sensors#comp:A1",
+   "doc_id": "kv220-sch-sensors",
+   "page": 1,
+   "bbox": [
+    231.0,
+    240.89,
+    363.0,
+    294.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "A1",
+   "text": "A1 — Контроллер компрессора",
+   "meta": {
+    "label": "A1",
+    "pn": "KV-9381",
+    "conn": "X2:1-2 (24 В)"
+   }
+  },
+  {
+   "fact_id": "kv220-sch-sensors#comp:B1",
+   "doc_id": "kv220-sch-sensors",
+   "page": 1,
+   "bbox": [
+    59.0,
+    150.89,
+    191.0,
+    204.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "B1",
+   "text": "B1 — Датчик давления масла",
+   "meta": {
+    "label": "B1",
+    "pn": "KV-4239",
+    "conn": "A1:IN1"
+   }
+  },
+  {
+   "fact_id": "kv220-sch-sensors#comp:B2",
+   "doc_id": "kv220-sch-sensors",
+   "page": 1,
+   "bbox": [
+    59.0,
+    250.89,
+    191.0,
+    304.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "B2",
+   "text": "B2 — Датчик температуры нагнетания",
+   "meta": {
+    "label": "B2",
+    "pn": "KV-2121",
+    "conn": "A1:IN2"
+   }
+  },
+  {
+   "fact_id": "kv220-sch-sensors#comp:B3",
+   "doc_id": "kv220-sch-sensors",
+   "page": 1,
+   "bbox": [
+    59.0,
+    350.89,
+    191.0,
+    404.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "B3",
+   "text": "B3 — Впускной клапан",
+   "meta": {
+    "label": "B3",
+    "pn": "KV-9692",
+    "conn": "A1:IN3"
+   }
+  },
+  {
+   "fact_id": "kv220-sch-sensors#comp:HL1",
+   "doc_id": "kv220-sch-sensors",
+   "page": 1,
+   "bbox": [
+    404.0,
+    240.89,
+    536.0,
+    294.89
+   ],
+   "kind": "diagram_component",
+   "anchor": "HL1",
+   "text": "HL1 — Сигнальная лампа «Авария»",
+   "meta": {
+    "label": "HL1",
+    "pn": null,
+    "conn": "A1:OUT1"
+   }
+  },
+  {
+   "fact_id": "kv220-sch-sensors#legend:A1",
+   "doc_id": "kv220-sch-sensors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    566.94,
+    546.28,
+    584.99
+   ],
+   "kind": "legend_row",
+   "anchor": "A1",
+   "text": "A1 | Контроллер компрессора | X2:1-2 (24 В) | KV-9381",
+   "meta": {
+    "label": "A1",
+    "pn": "KV-9381"
+   }
+  },
+  {
+   "fact_id": "kv220-sch-sensors#legend:B1",
+   "doc_id": "kv220-sch-sensors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    582.99,
+    546.28,
+    601.04
+   ],
+   "kind": "legend_row",
+   "anchor": "B1",
+   "text": "B1 | Датчик давления масла | A1:IN1 | KV-4239",
+   "meta": {
+    "label": "B1",
+    "pn": "KV-4239"
+   }
+  },
+  {
+   "fact_id": "kv220-sch-sensors#legend:B2",
+   "doc_id": "kv220-sch-sensors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    599.04,
+    546.28,
+    617.09
+   ],
+   "kind": "legend_row",
+   "anchor": "B2",
+   "text": "B2 | Датчик температуры нагнетания | A1:IN2 | KV-2121",
+   "meta": {
+    "label": "B2",
+    "pn": "KV-2121"
+   }
+  },
+  {
+   "fact_id": "kv220-sch-sensors#legend:B3",
+   "doc_id": "kv220-sch-sensors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    615.09,
+    546.28,
+    633.14
+   ],
+   "kind": "legend_row",
+   "anchor": "B3",
+   "text": "B3 | Впускной клапан | A1:IN3 | KV-9692",
+   "meta": {
+    "label": "B3",
+    "pn": "KV-9692"
+   }
+  },
+  {
+   "fact_id": "kv220-sch-sensors#legend:HL1",
+   "doc_id": "kv220-sch-sensors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    631.14,
+    546.28,
+    649.19
+   ],
+   "kind": "legend_row",
+   "anchor": "HL1",
+   "text": "HL1 | Сигнальная лампа «Авария» | A1:OUT1 | —",
+   "meta": {
+    "label": "HL1",
+    "pn": null
+   }
+  },
+  {
+   "fact_id": "kv220-sch-sensors#legend:X2",
+   "doc_id": "kv220-sch-sensors",
+   "page": 1,
+   "bbox": [
+    49.0,
+    647.19,
+    546.28,
+    665.24
+   ],
+   "kind": "legend_row",
+   "anchor": "X2",
+   "text": "X2 | Клеммник цепей управления | T1 → A1 | —",
+   "meta": {
+    "label": "X2",
+    "pn": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "doc_id": "lf1000-parts",
+ "file": "lf1000-parts.pdf",
+ "title": "LF-1000. Каталог запасных частей",
+ "model": "LF-1000",
+ "lang": "ru",
+ "kind": "parts",
+ "scanned": false,
+ "has_schematic": false,
+ "pages": 1,
+ "sha256": "130f2850945c554dc9052315f7cc1e700b8b525199798bd5016ba782e0f6e260",
+ "coords": "pymupdf top-left points, page 1-based",
+ "facts": [
+  {
+   "fact_id": "lf1000-parts#part:LF-7312",
+   "doc_id": "lf1000-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    132.25,
+    546.28,
+    150.3
+   ],
+   "kind": "table_row",
+   "anchor": "LF-7312",
+   "text": "LF-7312 | Двигатель привода дверей | LF-A1 Привод дверей | 1 | 24",
+   "meta": {
+    "model": "LF-1000",
+    "part": "LF-7312",
+    "assembly": "LF-A1"
+   }
+  },
+  {
+   "fact_id": "lf1000-parts#part:LF-5569",
+   "doc_id": "lf1000-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    148.3,
+    546.28,
+    166.35
+   ],
+   "kind": "table_row",
+   "anchor": "LF-5569",
+   "text": "LF-5569 | Зубчатый ремень дверей | LF-A1 Привод дверей | 1 | 24",
+   "meta": {
+    "model": "LF-1000",
+    "part": "LF-5569",
+    "assembly": "LF-A1"
+   }
+  },
+  {
+   "fact_id": "lf1000-parts#part:LF-8317",
+   "doc_id": "lf1000-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    164.35,
+    546.28,
+    182.4
+   ],
+   "kind": "table_row",
+   "anchor": "LF-8317",
+   "text": "LF-8317 | Датчик закрытия дверей | LF-A1 Привод дверей | 4 | 12",
+   "meta": {
+    "model": "LF-1000",
+    "part": "LF-8317",
+    "assembly": "LF-A1"
+   }
+  },
+  {
+   "fact_id": "lf1000-parts#part:LF-5179",
+   "doc_id": "lf1000-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    180.4,
+    546.28,
+    198.45
+   ],
+   "kind": "table_row",
+   "anchor": "LF-5179",
+   "text": "LF-5179 | Электродвигатель лебёдки | LF-A2 Лебёдка | 4 | 36",
+   "meta": {
+    "model": "LF-1000",
+    "part": "LF-5179",
+    "assembly": "LF-A2"
+   }
+  },
+  {
+   "fact_id": "lf1000-parts#part:LF-7773",
+   "doc_id": "lf1000-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    196.45,
+    546.28,
+    214.5
+   ],
+   "kind": "table_row",
+   "anchor": "LF-7773",
+   "text": "LF-7773 | Электромагнитный тормоз | LF-A2 Лебёдка | 1 | 6",
+   "meta": {
+    "model": "LF-1000",
+    "part": "LF-7773",
+    "assembly": "LF-A2"
+   }
+  },
+  {
+   "fact_id": "lf1000-parts#part:LF-3083",
+   "doc_id": "lf1000-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    212.5,
+    546.28,
+    230.55
+   ],
+   "kind": "table_row",
+   "anchor": "LF-3083",
+   "text": "LF-3083 | Энкодер двигателя | LF-A2 Лебёдка | 2 | 24",
+   "meta": {
+    "model": "LF-1000",
+    "part": "LF-3083",
+    "assembly": "LF-A2"
+   }
+  },
+  {
+   "fact_id": "lf1000-parts#part:LF-3879",
+   "doc_id": "lf1000-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    228.55,
+    546.28,
+    246.6
+   ],
+   "kind": "table_row",
+   "anchor": "LF-3879",
+   "text": "LF-3879 | Плата управления | LF-A3 Станция управления | 2 | 36",
+   "meta": {
+    "model": "LF-1000",
+    "part": "LF-3879",
+    "assembly": "LF-A3"
+   }
+  },
+  {
+   "fact_id": "lf1000-parts#part:LF-5288",
+   "doc_id": "lf1000-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    244.6,
+    546.28,
+    262.65
+   ],
+   "kind": "table_row",
+   "anchor": "LF-5288",
+   "text": "LF-5288 | Главный контактор | LF-A3 Станция управления | 4 | 24",
+   "meta": {
+    "model": "LF-1000",
+    "part": "LF-5288",
+    "assembly": "LF-A3"
+   }
+  },
+  {
+   "fact_id": "lf1000-parts#part:LF-4423",
+   "doc_id": "lf1000-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    260.65,
+    546.28,
+    278.7
+   ],
+   "kind": "table_row",
+   "anchor": "LF-4423",
+   "text": "LF-4423 | Блок питания 24 В | LF-A3 Станция управления | 1 | 12",
+   "meta": {
+    "model": "LF-1000",
+    "part": "LF-4423",
+    "assembly": "LF-A3"
+   }
+  },
+  {
+   "fact_id": "lf1000-parts#part:LF-1642",
+   "doc_id": "lf1000-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    276.7,
+    546.28,
+    294.75
+   ],
+   "kind": "table_row",
+   "anchor": "LF-1642",
+   "text": "LF-1642 | Ограничитель скорости | LF-A4 Ловители | 4 | 36",
+   "meta": {
+    "model": "LF-1000",
+    "part": "LF-1642",
+    "assembly": "LF-A4"
+   }
+  },
+  {
+   "fact_id": "lf1000-parts#part:LF-7077",
+   "doc_id": "lf1000-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    292.75,
+    546.28,
+    310.8
+   ],
+   "kind": "table_row",
+   "anchor": "LF-7077",
+   "text": "LF-7077 | Выключатель ловителей | LF-A4 Ловители | 2 | 12",
+   "meta": {
+    "model": "LF-1000",
+    "part": "LF-7077",
+    "assembly": "LF-A4"
+   }
+  },
+  {
+   "fact_id": "lf1000-parts#part:LF-7158",
+   "doc_id": "lf1000-parts",
+   "page": 1,
+   "bbox": [
+    49.0,
+    308.8,
+    546.28,
+    326.85
+   ],
+   "kind": "table_row",
+   "anchor": "LF-7158",
+   "text": "LF-7158 | Натяжное устройство | LF-A4 Ловители | 1 | 24",
+   "meta": {
+    "model": "LF-1000",
+    "part": "LF-7158",
+    "assembly": "LF-A4"
+   }
+  }
+ ]
+}
